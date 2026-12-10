@@ -1,0 +1,201 @@
+==============================================================================
+STEP 1: DATA INGESTION & INITIAL INSPECTION (UCI HEART DISEASE - 4 COHORTS)
+==============================================================================
+Combined raw dataset shape : 920 rows x 14 clinical columns
+Cohort breakdown:
+  - Cleveland      : 303 records
+  - Hungarian      : 294 records
+  - VA Long Beach  : 200 records
+  - Switzerland    : 123 records
+
+Raw Missing Value Audit (explicit '?' entries):
+  - age       :   0 missing ( 0.00%)
+  - sex       :   0 missing ( 0.00%)
+  - cp        :   0 missing ( 0.00%)
+  - trestbps  :  59 missing ( 6.41%)
+  - chol      :  30 missing ( 3.26%)
+  - fbs       :  90 missing ( 9.78%)
+  - restecg   :   2 missing ( 0.22%)
+  - thalach   :  55 missing ( 5.98%)
+  - exang     :  55 missing ( 5.98%)
+  - oldpeak   :  62 missing ( 6.74%)
+  - slope     : 309 missing (33.59%)
+  - ca        : 611 missing (66.41%)
+  - thal      : 486 missing (52.83%)
+
+Physiologically impossible zeros detected:
+  - chol == 0     : 172 records (unrecorded values coded as 0)
+  - trestbps == 0 : 1 record  (impossible resting blood pressure)
+
+==============================================================================
+STEP 2: DATA CLEANING, OUTLIER HANDLING (IQR), ENCODING & SCALING
+==============================================================================
+Dropped high-missingness columns (>50% null): 'ca' (66.41%), 'thal' (52.83%)
+Removed exact duplicate patient records     : 2
+Cleaned modeling dataset shape              : 918 rows x 11 features + 1 target
+Target class balance -> Yes: 508 (55.34%), No: 410 (44.66%)
+
+Stratified 80/20 Split -> Train: 734 records, Test: 184 records
+Imputation completed (training medians/modes applied to test split; 'slope' nulls coded as 'Not_Recorded').
+Remaining nulls -> Train: 0, Test: 0
+
+IQR Outlier Audit (1.5 x IQR Bounds Fitted on Training Split):
+  - age      : Q1= 47.00, Q3= 60.00, IQR=13.00, Fence=[ 27.50,  79.50], Capped= 0 (Train=0, Test=0)
+  - trestbps : Q1=120.00, Q3=140.00, IQR=20.00, Fence=[ 90.00, 170.00], Capped=27 (Train=23, Test=4)
+  - chol     : Q1=217.00, Q3=267.75, IQR=50.75, Fence=[140.88, 343.88], Capped=39 (Train=35, Test=4)
+  - thalach  : Q1=120.00, Q3=155.00, IQR=35.00, Fence=[ 67.50, 207.50], Capped= 3 (Train=2, Test=1)
+  - oldpeak  : Q1=  0.00, Q3=  1.50, IQR= 1.50, Fence=[ -2.25,   3.75], Capped=16 (Train=12, Test=4)
+
+Binary Label Encoding mappings : {'sex': {'Female': 0, 'Male': 1}, 'fbs': {'High_FBS': 0, 'Normal_FBS': 1}, 'exang': {'No': 0, 'Yes': 1}}
+Encoded feature matrix shape   : Train=(734, 19), Test=(184, 19)
+StandardScaler fitted on training split (mean=0, std=1) for distance-based KNN.
+
+==============================================================================
+STEP 3: DECISION TREE CLASSIFIER (ENTROPY / INFORMATION GAIN)
+==============================================================================
+10-Fold Stratified CV sweep over max_depth (min_samples_leaf=5):
+  max_depth= 2 | Train=0.7520 | 10-Fold CV=0.7468 (+/- 0.0354) | Test=0.7935
+  max_depth= 3 | Train=0.7602 | 10-Fold CV=0.7304 (+/- 0.0295) | Test=0.7880
+  max_depth= 4 | Train=0.7888 | 10-Fold CV=0.7509 (+/- 0.0573) | Test=0.7880 <-- Selected (Peak CV)
+  max_depth= 5 | Train=0.8134 | 10-Fold CV=0.7413 (+/- 0.0594) | Test=0.7663
+  max_depth= 6 | Train=0.8161 | 10-Fold CV=0.7385 (+/- 0.0557) | Test=0.7609
+  max_depth= 7 | Train=0.8447 | 10-Fold CV=0.7359 (+/- 0.0629) | Test=0.7717
+  max_depth= 8 | Train=0.8529 | 10-Fold CV=0.7073 (+/- 0.0627) | Test=0.7391
+  max_depth= 9 | Train=0.8692 | 10-Fold CV=0.7223 (+/- 0.0520) | Test=0.7609
+  max_depth=10 | Train=0.8733 | 10-Fold CV=0.7263 (+/- 0.0463) | Test=0.7663
+  max_depth=11 | Train=0.8747 | 10-Fold CV=0.7209 (+/- 0.0476) | Test=0.7500
+  max_depth=12 | Train=0.8747 | 10-Fold CV=0.7209 (+/- 0.0472) | Test=0.7500
+
+Unpruned Baseline DT (max_depth=None, leaves=142, depth=21):
+  Train Acc=1.0000 | CV Acc=0.7261 | Test Acc=0.7663 (Severe Overfitting!)
+
+Tuned Entropy Decision Tree (max_depth=4, min_samples_leaf=5):
+  Root Node Split   : cp_Asymptomatic <= 0.5 (Parent Entropy=0.9918, Info Gain=0.1888 bits)
+  Tree Structure    : Depth=4, Leaves=14
+  Test Accuracy     : 78.80%
+  Precision         : 79.44%
+  Recall/Sensitivity: 83.33%
+  Specificity       : 73.17%
+  F1-Score          : 81.34%
+  ROC-AUC           : 0.8508 | MCC: 0.5693
+  Confusion Matrix  : TN=60, FP=22, FN=17, TP=85
+  Runtime           : Train=2.984 ms, Predict=0.797 ms
+
+Extracted Decision Tree Rules:
+|--- cp_Asymptomatic <= 0.50
+|   |--- age <= 45.50
+|   |   |--- cp_Typical_Angina <= 0.50
+|   |   |   |--- exang <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- exang >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- cp_Typical_Angina >  0.50
+|   |   |   |--- class: 0
+|   |--- age >  45.50
+|   |   |--- sex <= 0.50
+|   |   |   |--- trestbps <= 127.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- trestbps >  127.50
+|   |   |   |   |--- class: 0
+|   |   |--- sex >  0.50
+|   |   |   |--- oldpeak <= 1.70
+|   |   |   |   |--- class: 0
+|   |   |   |--- oldpeak >  1.70
+|   |   |   |   |--- class: 1
+|--- cp_Asymptomatic >  0.50
+|   |--- exang <= 0.50
+|   |   |--- thalach <= 177.50
+|   |   |   |--- slope_Flat <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- slope_Flat >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- thalach >  177.50
+|   |   |   |--- class: 0
+|   |--- exang >  0.50
+|   |   |--- sex <= 0.50
+|   |   |   |--- oldpeak <= 0.90
+|   |   |   |   |--- class: 0
+|   |   |   |--- oldpeak >  0.90
+|   |   |   |   |--- class: 1
+|   |   |--- sex >  0.50
+|   |   |   |--- oldpeak <= 0.35
+|   |   |   |   |--- class: 1
+|   |   |   |--- oldpeak >  0.35
+|   |   |   |   |--- class: 1
+
+Top Decision Tree Feature Importances (Entropy Gain Share):
+  - cp_Asymptomatic           : 0.5186
+  - age                       : 0.1069
+  - exang                     : 0.1044
+  - sex                       : 0.0854
+  - oldpeak                   : 0.0758
+  - thalach                   : 0.0356
+  - slope_Flat                : 0.0264
+  - trestbps                  : 0.0250
+  - cp_Typical_Angina         : 0.0220
+
+==============================================================================
+STEP 4: K-NEAREST NEIGHBOUR (KNN) CLASSIFIER - SCALING & k-TUNING (k=1..20)
+==============================================================================
+KNN Accuracy Sweep (Euclidean Distance, k = 1 to 20):
+  k= 1 | 10-Fold CV(Scaled)=0.7440 (+/- 0.0484) | Test(Scaled)=0.7772 | Test(Unscaled)=0.6304
+  k= 2 | 10-Fold CV(Scaled)=0.7113 (+/- 0.0458) | Test(Scaled)=0.7826 | Test(Unscaled)=0.6033
+  k= 3 | 10-Fold CV(Scaled)=0.7687 (+/- 0.0532) | Test(Scaled)=0.7935 | Test(Unscaled)=0.6413
+  k= 4 | 10-Fold CV(Scaled)=0.7577 (+/- 0.0549) | Test(Scaled)=0.8098 | Test(Unscaled)=0.6630
+  k= 5 | 10-Fold CV(Scaled)=0.7728 (+/- 0.0575) | Test(Scaled)=0.7935 | Test(Unscaled)=0.6793
+  k= 6 | 10-Fold CV(Scaled)=0.7619 (+/- 0.0622) | Test(Scaled)=0.7880 | Test(Unscaled)=0.6576
+  k= 7 | 10-Fold CV(Scaled)=0.7714 (+/- 0.0526) | Test(Scaled)=0.7826 | Test(Unscaled)=0.6576
+  k= 8 | 10-Fold CV(Scaled)=0.7551 (+/- 0.0580) | Test(Scaled)=0.7935 | Test(Unscaled)=0.6522
+  k= 9 | 10-Fold CV(Scaled)=0.7660 (+/- 0.0543) | Test(Scaled)=0.7989 | Test(Unscaled)=0.6467
+  k=10 | 10-Fold CV(Scaled)=0.7524 (+/- 0.0587) | Test(Scaled)=0.7935 | Test(Unscaled)=0.6576
+  k=11 | 10-Fold CV(Scaled)=0.7673 (+/- 0.0579) | Test(Scaled)=0.7935 | Test(Unscaled)=0.6522
+  k=12 | 10-Fold CV(Scaled)=0.7755 (+/- 0.0602) | Test(Scaled)=0.7935 | Test(Unscaled)=0.6630
+  k=13 | 10-Fold CV(Scaled)=0.7768 (+/- 0.0537) | Test(Scaled)=0.7826 | Test(Unscaled)=0.6413
+  k=14 | 10-Fold CV(Scaled)=0.7687 (+/- 0.0587) | Test(Scaled)=0.8315 | Test(Unscaled)=0.6630
+  k=15 | 10-Fold CV(Scaled)=0.7768 (+/- 0.0577) | Test(Scaled)=0.8152 | Test(Unscaled)=0.6793
+  k=16 | 10-Fold CV(Scaled)=0.7755 (+/- 0.0641) | Test(Scaled)=0.8207 | Test(Unscaled)=0.6739
+  k=17 | 10-Fold CV(Scaled)=0.7741 (+/- 0.0575) | Test(Scaled)=0.8261 | Test(Unscaled)=0.6739
+  k=18 | 10-Fold CV(Scaled)=0.7755 (+/- 0.0533) | Test(Scaled)=0.8207 | Test(Unscaled)=0.6685
+  k=19 | 10-Fold CV(Scaled)=0.7891 (+/- 0.0501) | Test(Scaled)=0.8424 | Test(Unscaled)=0.6957 <-- Optimal k (Peak CV)
+  k=20 | 10-Fold CV(Scaled)=0.7863 (+/- 0.0423) | Test(Scaled)=0.8370 | Test(Unscaled)=0.6957
+
+Final Scaled KNN (k=19, Euclidean Distance, StandardScaler):
+  Test Accuracy     : 84.24% (vs. 69.57% unscaled -> +14.67 pp gain)
+  Precision         : 81.20%
+  Recall/Sensitivity: 93.14%
+  Specificity       : 73.17%
+  F1-Score          : 86.76%
+  ROC-AUC           : 0.9018 | MCC: 0.6849
+  Confusion Matrix  : TN=60, FP=22, FN=7, TP=95
+  Runtime           : Train=0.375 ms, Predict=9.845 ms
+
+==============================================================================
+STEP 5: HEAD-TO-HEAD MODEL COMPARISON (HOLD-OUT TEST SET, n = 184)
+==============================================================================
+                            Model  CV Acc (%)  Test Acc (%)  Precision (%)  Recall (%)  Specificity (%)  F1 (%)  ROC-AUC
+     Decision Tree (Entropy, d=4)       75.09         78.80          79.44       83.33            73.17   81.34   0.8508
+              KNN Unscaled (k=19)         NaN         69.57          70.91       76.47            60.98   73.58   0.7244
+KNN Scaled (k=19, StandardScaler)       78.91         84.24          81.20       93.14            73.17   86.76   0.9018
+
+Classification Report - Decision Tree (Entropy, max_depth=4):
+                  precision    recall  f1-score   support
+
+No Heart Disease     0.7792    0.7317    0.7547        82
+   Heart Disease     0.7944    0.8333    0.8134       102
+
+        accuracy                         0.7880       184
+       macro avg     0.7868    0.7825    0.7841       184
+    weighted avg     0.7876    0.7880    0.7872       184
+
+Classification Report - Scaled KNN (k=19, Euclidean):
+                  precision    recall  f1-score   support
+
+No Heart Disease     0.8955    0.7317    0.8054        82
+   Heart Disease     0.8120    0.9314    0.8676       102
+
+        accuracy                         0.8424       184
+       macro avg     0.8537    0.8315    0.8365       184
+    weighted avg     0.8492    0.8424    0.8399       184
+
+
+All figures saved to figures/ and structured metrics saved to outputs/metrics_summary.json.

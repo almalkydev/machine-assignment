@@ -1,0 +1,921 @@
+age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal,cohort,HeartDisease
+63.0,Male,Typical_Angina,145.0,233.0,High_FBS,LV_Hypertrophy,150.0,No,2.3,Downsloping,0.0,6.0,Cleveland,No
+67.0,Male,Asymptomatic,160.0,286.0,Normal_FBS,LV_Hypertrophy,108.0,Yes,1.5,Flat,3.0,3.0,Cleveland,Yes
+67.0,Male,Asymptomatic,120.0,229.0,Normal_FBS,LV_Hypertrophy,129.0,Yes,2.6,Flat,2.0,7.0,Cleveland,Yes
+37.0,Male,Non_Anginal,130.0,250.0,Normal_FBS,Normal,187.0,No,3.5,Downsloping,0.0,3.0,Cleveland,No
+41.0,Female,Atypical_Angina,130.0,204.0,Normal_FBS,LV_Hypertrophy,172.0,No,1.4,Upsloping,0.0,3.0,Cleveland,No
+56.0,Male,Atypical_Angina,120.0,236.0,Normal_FBS,Normal,178.0,No,0.8,Upsloping,0.0,3.0,Cleveland,No
+62.0,Female,Asymptomatic,140.0,268.0,Normal_FBS,LV_Hypertrophy,160.0,No,3.6,Downsloping,2.0,3.0,Cleveland,Yes
+57.0,Female,Asymptomatic,120.0,354.0,Normal_FBS,Normal,163.0,Yes,0.6,Upsloping,0.0,3.0,Cleveland,No
+63.0,Male,Asymptomatic,130.0,254.0,Normal_FBS,LV_Hypertrophy,147.0,No,1.4,Flat,1.0,7.0,Cleveland,Yes
+53.0,Male,Asymptomatic,140.0,203.0,High_FBS,LV_Hypertrophy,155.0,Yes,3.1,Downsloping,0.0,7.0,Cleveland,Yes
+57.0,Male,Asymptomatic,140.0,192.0,Normal_FBS,Normal,148.0,No,0.4,Flat,0.0,6.0,Cleveland,No
+56.0,Female,Atypical_Angina,140.0,294.0,Normal_FBS,LV_Hypertrophy,153.0,No,1.3,Flat,0.0,3.0,Cleveland,No
+56.0,Male,Non_Anginal,130.0,256.0,High_FBS,LV_Hypertrophy,142.0,Yes,0.6,Flat,1.0,6.0,Cleveland,Yes
+44.0,Male,Atypical_Angina,120.0,263.0,Normal_FBS,Normal,173.0,No,0.0,Upsloping,0.0,7.0,Cleveland,No
+52.0,Male,Non_Anginal,172.0,199.0,High_FBS,Normal,162.0,No,0.5,Upsloping,0.0,7.0,Cleveland,No
+57.0,Male,Non_Anginal,150.0,168.0,Normal_FBS,Normal,174.0,No,1.6,Upsloping,0.0,3.0,Cleveland,No
+48.0,Male,Atypical_Angina,110.0,229.0,Normal_FBS,Normal,168.0,No,1.0,Downsloping,0.0,7.0,Cleveland,Yes
+54.0,Male,Asymptomatic,140.0,239.0,Normal_FBS,Normal,160.0,No,1.2,Upsloping,0.0,3.0,Cleveland,No
+48.0,Female,Non_Anginal,130.0,275.0,Normal_FBS,Normal,139.0,No,0.2,Upsloping,0.0,3.0,Cleveland,No
+49.0,Male,Atypical_Angina,130.0,266.0,Normal_FBS,Normal,171.0,No,0.6,Upsloping,0.0,3.0,Cleveland,No
+64.0,Male,Typical_Angina,110.0,211.0,Normal_FBS,LV_Hypertrophy,144.0,Yes,1.8,Flat,0.0,3.0,Cleveland,No
+58.0,Female,Typical_Angina,150.0,283.0,High_FBS,LV_Hypertrophy,162.0,No,1.0,Upsloping,0.0,3.0,Cleveland,No
+58.0,Male,Atypical_Angina,120.0,284.0,Normal_FBS,LV_Hypertrophy,160.0,No,1.8,Flat,0.0,3.0,Cleveland,Yes
+58.0,Male,Non_Anginal,132.0,224.0,Normal_FBS,LV_Hypertrophy,173.0,No,3.2,Upsloping,2.0,7.0,Cleveland,Yes
+60.0,Male,Asymptomatic,130.0,206.0,Normal_FBS,LV_Hypertrophy,132.0,Yes,2.4,Flat,2.0,7.0,Cleveland,Yes
+50.0,Female,Non_Anginal,120.0,219.0,Normal_FBS,Normal,158.0,No,1.6,Flat,0.0,3.0,Cleveland,No
+58.0,Female,Non_Anginal,120.0,340.0,Normal_FBS,Normal,172.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+66.0,Female,Typical_Angina,150.0,226.0,Normal_FBS,Normal,114.0,No,2.6,Downsloping,0.0,3.0,Cleveland,No
+43.0,Male,Asymptomatic,150.0,247.0,Normal_FBS,Normal,171.0,No,1.5,Upsloping,0.0,3.0,Cleveland,No
+40.0,Male,Asymptomatic,110.0,167.0,Normal_FBS,LV_Hypertrophy,114.0,Yes,2.0,Flat,0.0,7.0,Cleveland,Yes
+69.0,Female,Typical_Angina,140.0,239.0,Normal_FBS,Normal,151.0,No,1.8,Upsloping,2.0,3.0,Cleveland,No
+60.0,Male,Asymptomatic,117.0,230.0,High_FBS,Normal,160.0,Yes,1.4,Upsloping,2.0,7.0,Cleveland,Yes
+64.0,Male,Non_Anginal,140.0,335.0,Normal_FBS,Normal,158.0,No,0.0,Upsloping,0.0,3.0,Cleveland,Yes
+59.0,Male,Asymptomatic,135.0,234.0,Normal_FBS,Normal,161.0,No,0.5,Flat,0.0,7.0,Cleveland,No
+44.0,Male,Non_Anginal,130.0,233.0,Normal_FBS,Normal,179.0,Yes,0.4,Upsloping,0.0,3.0,Cleveland,No
+42.0,Male,Asymptomatic,140.0,226.0,Normal_FBS,Normal,178.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+43.0,Male,Asymptomatic,120.0,177.0,Normal_FBS,LV_Hypertrophy,120.0,Yes,2.5,Flat,0.0,7.0,Cleveland,Yes
+57.0,Male,Asymptomatic,150.0,276.0,Normal_FBS,LV_Hypertrophy,112.0,Yes,0.6,Flat,1.0,6.0,Cleveland,Yes
+55.0,Male,Asymptomatic,132.0,353.0,Normal_FBS,Normal,132.0,Yes,1.2,Flat,1.0,7.0,Cleveland,Yes
+61.0,Male,Non_Anginal,150.0,243.0,High_FBS,Normal,137.0,Yes,1.0,Flat,0.0,3.0,Cleveland,No
+65.0,Female,Asymptomatic,150.0,225.0,Normal_FBS,LV_Hypertrophy,114.0,No,1.0,Flat,3.0,7.0,Cleveland,Yes
+40.0,Male,Typical_Angina,140.0,199.0,Normal_FBS,Normal,178.0,Yes,1.4,Upsloping,0.0,7.0,Cleveland,No
+71.0,Female,Atypical_Angina,160.0,302.0,Normal_FBS,Normal,162.0,No,0.4,Upsloping,2.0,3.0,Cleveland,No
+59.0,Male,Non_Anginal,150.0,212.0,High_FBS,Normal,157.0,No,1.6,Upsloping,0.0,3.0,Cleveland,No
+61.0,Female,Asymptomatic,130.0,330.0,Normal_FBS,LV_Hypertrophy,169.0,No,0.0,Upsloping,0.0,3.0,Cleveland,Yes
+58.0,Male,Non_Anginal,112.0,230.0,Normal_FBS,LV_Hypertrophy,165.0,No,2.5,Flat,1.0,7.0,Cleveland,Yes
+51.0,Male,Non_Anginal,110.0,175.0,Normal_FBS,Normal,123.0,No,0.6,Upsloping,0.0,3.0,Cleveland,No
+50.0,Male,Asymptomatic,150.0,243.0,Normal_FBS,LV_Hypertrophy,128.0,No,2.6,Flat,0.0,7.0,Cleveland,Yes
+65.0,Female,Non_Anginal,140.0,417.0,High_FBS,LV_Hypertrophy,157.0,No,0.8,Upsloping,1.0,3.0,Cleveland,No
+53.0,Male,Non_Anginal,130.0,197.0,High_FBS,LV_Hypertrophy,152.0,No,1.2,Downsloping,0.0,3.0,Cleveland,No
+41.0,Female,Atypical_Angina,105.0,198.0,Normal_FBS,Normal,168.0,No,0.0,Upsloping,1.0,3.0,Cleveland,No
+65.0,Male,Asymptomatic,120.0,177.0,Normal_FBS,Normal,140.0,No,0.4,Upsloping,0.0,7.0,Cleveland,No
+44.0,Male,Asymptomatic,112.0,290.0,Normal_FBS,LV_Hypertrophy,153.0,No,0.0,Upsloping,1.0,3.0,Cleveland,Yes
+44.0,Male,Atypical_Angina,130.0,219.0,Normal_FBS,LV_Hypertrophy,188.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+60.0,Male,Asymptomatic,130.0,253.0,Normal_FBS,Normal,144.0,Yes,1.4,Upsloping,1.0,7.0,Cleveland,Yes
+54.0,Male,Asymptomatic,124.0,266.0,Normal_FBS,LV_Hypertrophy,109.0,Yes,2.2,Flat,1.0,7.0,Cleveland,Yes
+50.0,Male,Non_Anginal,140.0,233.0,Normal_FBS,Normal,163.0,No,0.6,Flat,1.0,7.0,Cleveland,Yes
+41.0,Male,Asymptomatic,110.0,172.0,Normal_FBS,LV_Hypertrophy,158.0,No,0.0,Upsloping,0.0,7.0,Cleveland,Yes
+54.0,Male,Non_Anginal,125.0,273.0,Normal_FBS,LV_Hypertrophy,152.0,No,0.5,Downsloping,1.0,3.0,Cleveland,No
+51.0,Male,Typical_Angina,125.0,213.0,Normal_FBS,LV_Hypertrophy,125.0,Yes,1.4,Upsloping,1.0,3.0,Cleveland,No
+51.0,Female,Asymptomatic,130.0,305.0,Normal_FBS,Normal,142.0,Yes,1.2,Flat,0.0,7.0,Cleveland,Yes
+46.0,Female,Non_Anginal,142.0,177.0,Normal_FBS,LV_Hypertrophy,160.0,Yes,1.4,Downsloping,0.0,3.0,Cleveland,No
+58.0,Male,Asymptomatic,128.0,216.0,Normal_FBS,LV_Hypertrophy,131.0,Yes,2.2,Flat,3.0,7.0,Cleveland,Yes
+54.0,Female,Non_Anginal,135.0,304.0,High_FBS,Normal,170.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+54.0,Male,Asymptomatic,120.0,188.0,Normal_FBS,Normal,113.0,No,1.4,Flat,1.0,7.0,Cleveland,Yes
+60.0,Male,Asymptomatic,145.0,282.0,Normal_FBS,LV_Hypertrophy,142.0,Yes,2.8,Flat,2.0,7.0,Cleveland,Yes
+60.0,Male,Non_Anginal,140.0,185.0,Normal_FBS,LV_Hypertrophy,155.0,No,3.0,Flat,0.0,3.0,Cleveland,Yes
+54.0,Male,Non_Anginal,150.0,232.0,Normal_FBS,LV_Hypertrophy,165.0,No,1.6,Upsloping,0.0,7.0,Cleveland,No
+59.0,Male,Asymptomatic,170.0,326.0,Normal_FBS,LV_Hypertrophy,140.0,Yes,3.4,Downsloping,0.0,7.0,Cleveland,Yes
+46.0,Male,Non_Anginal,150.0,231.0,Normal_FBS,Normal,147.0,No,3.6,Flat,0.0,3.0,Cleveland,Yes
+65.0,Female,Non_Anginal,155.0,269.0,Normal_FBS,Normal,148.0,No,0.8,Upsloping,0.0,3.0,Cleveland,No
+67.0,Male,Asymptomatic,125.0,254.0,High_FBS,Normal,163.0,No,0.2,Flat,2.0,7.0,Cleveland,Yes
+62.0,Male,Asymptomatic,120.0,267.0,Normal_FBS,Normal,99.0,Yes,1.8,Flat,2.0,7.0,Cleveland,Yes
+65.0,Male,Asymptomatic,110.0,248.0,Normal_FBS,LV_Hypertrophy,158.0,No,0.6,Upsloping,2.0,6.0,Cleveland,Yes
+44.0,Male,Asymptomatic,110.0,197.0,Normal_FBS,LV_Hypertrophy,177.0,No,0.0,Upsloping,1.0,3.0,Cleveland,Yes
+65.0,Female,Non_Anginal,160.0,360.0,Normal_FBS,LV_Hypertrophy,151.0,No,0.8,Upsloping,0.0,3.0,Cleveland,No
+60.0,Male,Asymptomatic,125.0,258.0,Normal_FBS,LV_Hypertrophy,141.0,Yes,2.8,Flat,1.0,7.0,Cleveland,Yes
+51.0,Female,Non_Anginal,140.0,308.0,Normal_FBS,LV_Hypertrophy,142.0,No,1.5,Upsloping,1.0,3.0,Cleveland,No
+48.0,Male,Atypical_Angina,130.0,245.0,Normal_FBS,LV_Hypertrophy,180.0,No,0.2,Flat,0.0,3.0,Cleveland,No
+58.0,Male,Asymptomatic,150.0,270.0,Normal_FBS,LV_Hypertrophy,111.0,Yes,0.8,Upsloping,0.0,7.0,Cleveland,Yes
+45.0,Male,Asymptomatic,104.0,208.0,Normal_FBS,LV_Hypertrophy,148.0,Yes,3.0,Flat,0.0,3.0,Cleveland,No
+53.0,Female,Asymptomatic,130.0,264.0,Normal_FBS,LV_Hypertrophy,143.0,No,0.4,Flat,0.0,3.0,Cleveland,No
+39.0,Male,Non_Anginal,140.0,321.0,Normal_FBS,LV_Hypertrophy,182.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+68.0,Male,Non_Anginal,180.0,274.0,High_FBS,LV_Hypertrophy,150.0,Yes,1.6,Flat,0.0,7.0,Cleveland,Yes
+52.0,Male,Atypical_Angina,120.0,325.0,Normal_FBS,Normal,172.0,No,0.2,Upsloping,0.0,3.0,Cleveland,No
+44.0,Male,Non_Anginal,140.0,235.0,Normal_FBS,LV_Hypertrophy,180.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+47.0,Male,Non_Anginal,138.0,257.0,Normal_FBS,LV_Hypertrophy,156.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+53.0,Female,Non_Anginal,128.0,216.0,Normal_FBS,LV_Hypertrophy,115.0,No,0.0,Upsloping,0.0,,Cleveland,No
+53.0,Female,Asymptomatic,138.0,234.0,Normal_FBS,LV_Hypertrophy,160.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+51.0,Female,Non_Anginal,130.0,256.0,Normal_FBS,LV_Hypertrophy,149.0,No,0.5,Upsloping,0.0,3.0,Cleveland,No
+66.0,Male,Asymptomatic,120.0,302.0,Normal_FBS,LV_Hypertrophy,151.0,No,0.4,Flat,0.0,3.0,Cleveland,No
+62.0,Female,Asymptomatic,160.0,164.0,Normal_FBS,LV_Hypertrophy,145.0,No,6.2,Downsloping,3.0,7.0,Cleveland,Yes
+62.0,Male,Non_Anginal,130.0,231.0,Normal_FBS,Normal,146.0,No,1.8,Flat,3.0,7.0,Cleveland,No
+44.0,Female,Non_Anginal,108.0,141.0,Normal_FBS,Normal,175.0,No,0.6,Flat,0.0,3.0,Cleveland,No
+63.0,Female,Non_Anginal,135.0,252.0,Normal_FBS,LV_Hypertrophy,172.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+52.0,Male,Asymptomatic,128.0,255.0,Normal_FBS,Normal,161.0,Yes,0.0,Upsloping,1.0,7.0,Cleveland,Yes
+59.0,Male,Asymptomatic,110.0,239.0,Normal_FBS,LV_Hypertrophy,142.0,Yes,1.2,Flat,1.0,7.0,Cleveland,Yes
+60.0,Female,Asymptomatic,150.0,258.0,Normal_FBS,LV_Hypertrophy,157.0,No,2.6,Flat,2.0,7.0,Cleveland,Yes
+52.0,Male,Atypical_Angina,134.0,201.0,Normal_FBS,Normal,158.0,No,0.8,Upsloping,1.0,3.0,Cleveland,No
+48.0,Male,Asymptomatic,122.0,222.0,Normal_FBS,LV_Hypertrophy,186.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+45.0,Male,Asymptomatic,115.0,260.0,Normal_FBS,LV_Hypertrophy,185.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+34.0,Male,Typical_Angina,118.0,182.0,Normal_FBS,LV_Hypertrophy,174.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+57.0,Female,Asymptomatic,128.0,303.0,Normal_FBS,LV_Hypertrophy,159.0,No,0.0,Upsloping,1.0,3.0,Cleveland,No
+71.0,Female,Non_Anginal,110.0,265.0,High_FBS,LV_Hypertrophy,130.0,No,0.0,Upsloping,1.0,3.0,Cleveland,No
+49.0,Male,Non_Anginal,120.0,188.0,Normal_FBS,Normal,139.0,No,2.0,Flat,3.0,7.0,Cleveland,Yes
+54.0,Male,Atypical_Angina,108.0,309.0,Normal_FBS,Normal,156.0,No,0.0,Upsloping,0.0,7.0,Cleveland,No
+59.0,Male,Asymptomatic,140.0,177.0,Normal_FBS,Normal,162.0,Yes,0.0,Upsloping,1.0,7.0,Cleveland,Yes
+57.0,Male,Non_Anginal,128.0,229.0,Normal_FBS,LV_Hypertrophy,150.0,No,0.4,Flat,1.0,7.0,Cleveland,Yes
+61.0,Male,Asymptomatic,120.0,260.0,Normal_FBS,Normal,140.0,Yes,3.6,Flat,1.0,7.0,Cleveland,Yes
+39.0,Male,Asymptomatic,118.0,219.0,Normal_FBS,Normal,140.0,No,1.2,Flat,0.0,7.0,Cleveland,Yes
+61.0,Female,Asymptomatic,145.0,307.0,Normal_FBS,LV_Hypertrophy,146.0,Yes,1.0,Flat,0.0,7.0,Cleveland,Yes
+56.0,Male,Asymptomatic,125.0,249.0,High_FBS,LV_Hypertrophy,144.0,Yes,1.2,Flat,1.0,3.0,Cleveland,Yes
+52.0,Male,Typical_Angina,118.0,186.0,Normal_FBS,LV_Hypertrophy,190.0,No,0.0,Flat,0.0,6.0,Cleveland,No
+43.0,Female,Asymptomatic,132.0,341.0,High_FBS,LV_Hypertrophy,136.0,Yes,3.0,Flat,0.0,7.0,Cleveland,Yes
+62.0,Female,Non_Anginal,130.0,263.0,Normal_FBS,Normal,97.0,No,1.2,Flat,1.0,7.0,Cleveland,Yes
+41.0,Male,Atypical_Angina,135.0,203.0,Normal_FBS,Normal,132.0,No,0.0,Flat,0.0,6.0,Cleveland,No
+58.0,Male,Non_Anginal,140.0,211.0,High_FBS,LV_Hypertrophy,165.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+35.0,Female,Asymptomatic,138.0,183.0,Normal_FBS,Normal,182.0,No,1.4,Upsloping,0.0,3.0,Cleveland,No
+63.0,Male,Asymptomatic,130.0,330.0,High_FBS,LV_Hypertrophy,132.0,Yes,1.8,Upsloping,3.0,7.0,Cleveland,Yes
+65.0,Male,Asymptomatic,135.0,254.0,Normal_FBS,LV_Hypertrophy,127.0,No,2.8,Flat,1.0,7.0,Cleveland,Yes
+48.0,Male,Asymptomatic,130.0,256.0,High_FBS,LV_Hypertrophy,150.0,Yes,0.0,Upsloping,2.0,7.0,Cleveland,Yes
+63.0,Female,Asymptomatic,150.0,407.0,Normal_FBS,LV_Hypertrophy,154.0,No,4.0,Flat,3.0,7.0,Cleveland,Yes
+51.0,Male,Non_Anginal,100.0,222.0,Normal_FBS,Normal,143.0,Yes,1.2,Flat,0.0,3.0,Cleveland,No
+55.0,Male,Asymptomatic,140.0,217.0,Normal_FBS,Normal,111.0,Yes,5.6,Downsloping,0.0,7.0,Cleveland,Yes
+65.0,Male,Typical_Angina,138.0,282.0,High_FBS,LV_Hypertrophy,174.0,No,1.4,Flat,1.0,3.0,Cleveland,Yes
+45.0,Female,Atypical_Angina,130.0,234.0,Normal_FBS,LV_Hypertrophy,175.0,No,0.6,Flat,0.0,3.0,Cleveland,No
+56.0,Female,Asymptomatic,200.0,288.0,High_FBS,LV_Hypertrophy,133.0,Yes,4.0,Downsloping,2.0,7.0,Cleveland,Yes
+54.0,Male,Asymptomatic,110.0,239.0,Normal_FBS,Normal,126.0,Yes,2.8,Flat,1.0,7.0,Cleveland,Yes
+44.0,Male,Atypical_Angina,120.0,220.0,Normal_FBS,Normal,170.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+62.0,Female,Asymptomatic,124.0,209.0,Normal_FBS,Normal,163.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+54.0,Male,Non_Anginal,120.0,258.0,Normal_FBS,LV_Hypertrophy,147.0,No,0.4,Flat,0.0,7.0,Cleveland,No
+51.0,Male,Non_Anginal,94.0,227.0,Normal_FBS,Normal,154.0,Yes,0.0,Upsloping,1.0,7.0,Cleveland,No
+29.0,Male,Atypical_Angina,130.0,204.0,Normal_FBS,LV_Hypertrophy,202.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+51.0,Male,Asymptomatic,140.0,261.0,Normal_FBS,LV_Hypertrophy,186.0,Yes,0.0,Upsloping,0.0,3.0,Cleveland,No
+43.0,Female,Non_Anginal,122.0,213.0,Normal_FBS,Normal,165.0,No,0.2,Flat,0.0,3.0,Cleveland,No
+55.0,Female,Atypical_Angina,135.0,250.0,Normal_FBS,LV_Hypertrophy,161.0,No,1.4,Flat,0.0,3.0,Cleveland,No
+70.0,Male,Asymptomatic,145.0,174.0,Normal_FBS,Normal,125.0,Yes,2.6,Downsloping,0.0,7.0,Cleveland,Yes
+62.0,Male,Atypical_Angina,120.0,281.0,Normal_FBS,LV_Hypertrophy,103.0,No,1.4,Flat,1.0,7.0,Cleveland,Yes
+35.0,Male,Asymptomatic,120.0,198.0,Normal_FBS,Normal,130.0,Yes,1.6,Flat,0.0,7.0,Cleveland,Yes
+51.0,Male,Non_Anginal,125.0,245.0,High_FBS,LV_Hypertrophy,166.0,No,2.4,Flat,0.0,3.0,Cleveland,No
+59.0,Male,Atypical_Angina,140.0,221.0,Normal_FBS,Normal,164.0,Yes,0.0,Upsloping,0.0,3.0,Cleveland,No
+59.0,Male,Typical_Angina,170.0,288.0,Normal_FBS,LV_Hypertrophy,159.0,No,0.2,Flat,0.0,7.0,Cleveland,Yes
+52.0,Male,Atypical_Angina,128.0,205.0,High_FBS,Normal,184.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+64.0,Male,Non_Anginal,125.0,309.0,Normal_FBS,Normal,131.0,Yes,1.8,Flat,0.0,7.0,Cleveland,Yes
+58.0,Male,Non_Anginal,105.0,240.0,Normal_FBS,LV_Hypertrophy,154.0,Yes,0.6,Flat,0.0,7.0,Cleveland,No
+47.0,Male,Non_Anginal,108.0,243.0,Normal_FBS,Normal,152.0,No,0.0,Upsloping,0.0,3.0,Cleveland,Yes
+57.0,Male,Asymptomatic,165.0,289.0,High_FBS,LV_Hypertrophy,124.0,No,1.0,Flat,3.0,7.0,Cleveland,Yes
+41.0,Male,Non_Anginal,112.0,250.0,Normal_FBS,Normal,179.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+45.0,Male,Atypical_Angina,128.0,308.0,Normal_FBS,LV_Hypertrophy,170.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+60.0,Female,Non_Anginal,102.0,318.0,Normal_FBS,Normal,160.0,No,0.0,Upsloping,1.0,3.0,Cleveland,No
+52.0,Male,Typical_Angina,152.0,298.0,High_FBS,Normal,178.0,No,1.2,Flat,0.0,7.0,Cleveland,No
+42.0,Female,Asymptomatic,102.0,265.0,Normal_FBS,LV_Hypertrophy,122.0,No,0.6,Flat,0.0,3.0,Cleveland,No
+67.0,Female,Non_Anginal,115.0,564.0,Normal_FBS,LV_Hypertrophy,160.0,No,1.6,Flat,0.0,7.0,Cleveland,No
+55.0,Male,Asymptomatic,160.0,289.0,Normal_FBS,LV_Hypertrophy,145.0,Yes,0.8,Flat,1.0,7.0,Cleveland,Yes
+64.0,Male,Asymptomatic,120.0,246.0,Normal_FBS,LV_Hypertrophy,96.0,Yes,2.2,Downsloping,1.0,3.0,Cleveland,Yes
+70.0,Male,Asymptomatic,130.0,322.0,Normal_FBS,LV_Hypertrophy,109.0,No,2.4,Flat,3.0,3.0,Cleveland,Yes
+51.0,Male,Asymptomatic,140.0,299.0,Normal_FBS,Normal,173.0,Yes,1.6,Upsloping,0.0,7.0,Cleveland,Yes
+58.0,Male,Asymptomatic,125.0,300.0,Normal_FBS,LV_Hypertrophy,171.0,No,0.0,Upsloping,2.0,7.0,Cleveland,Yes
+60.0,Male,Asymptomatic,140.0,293.0,Normal_FBS,LV_Hypertrophy,170.0,No,1.2,Flat,2.0,7.0,Cleveland,Yes
+68.0,Male,Non_Anginal,118.0,277.0,Normal_FBS,Normal,151.0,No,1.0,Upsloping,1.0,7.0,Cleveland,No
+46.0,Male,Atypical_Angina,101.0,197.0,High_FBS,Normal,156.0,No,0.0,Upsloping,0.0,7.0,Cleveland,No
+77.0,Male,Asymptomatic,125.0,304.0,Normal_FBS,LV_Hypertrophy,162.0,Yes,0.0,Upsloping,3.0,3.0,Cleveland,Yes
+54.0,Female,Non_Anginal,110.0,214.0,Normal_FBS,Normal,158.0,No,1.6,Flat,0.0,3.0,Cleveland,No
+58.0,Female,Asymptomatic,100.0,248.0,Normal_FBS,LV_Hypertrophy,122.0,No,1.0,Flat,0.0,3.0,Cleveland,No
+48.0,Male,Non_Anginal,124.0,255.0,High_FBS,Normal,175.0,No,0.0,Upsloping,2.0,3.0,Cleveland,No
+57.0,Male,Asymptomatic,132.0,207.0,Normal_FBS,Normal,168.0,Yes,0.0,Upsloping,0.0,7.0,Cleveland,No
+52.0,Male,Non_Anginal,138.0,223.0,Normal_FBS,Normal,169.0,No,0.0,Upsloping,,3.0,Cleveland,No
+54.0,Female,Atypical_Angina,132.0,288.0,High_FBS,LV_Hypertrophy,159.0,Yes,0.0,Upsloping,1.0,3.0,Cleveland,No
+35.0,Male,Asymptomatic,126.0,282.0,Normal_FBS,LV_Hypertrophy,156.0,Yes,0.0,Upsloping,0.0,7.0,Cleveland,Yes
+45.0,Female,Atypical_Angina,112.0,160.0,Normal_FBS,Normal,138.0,No,0.0,Flat,0.0,3.0,Cleveland,No
+70.0,Male,Non_Anginal,160.0,269.0,Normal_FBS,Normal,112.0,Yes,2.9,Flat,1.0,7.0,Cleveland,Yes
+53.0,Male,Asymptomatic,142.0,226.0,Normal_FBS,LV_Hypertrophy,111.0,Yes,0.0,Upsloping,0.0,7.0,Cleveland,No
+59.0,Female,Asymptomatic,174.0,249.0,Normal_FBS,Normal,143.0,Yes,0.0,Flat,0.0,3.0,Cleveland,Yes
+62.0,Female,Asymptomatic,140.0,394.0,Normal_FBS,LV_Hypertrophy,157.0,No,1.2,Flat,0.0,3.0,Cleveland,No
+64.0,Male,Asymptomatic,145.0,212.0,Normal_FBS,LV_Hypertrophy,132.0,No,2.0,Flat,2.0,6.0,Cleveland,Yes
+57.0,Male,Asymptomatic,152.0,274.0,Normal_FBS,Normal,88.0,Yes,1.2,Flat,1.0,7.0,Cleveland,Yes
+52.0,Male,Asymptomatic,108.0,233.0,High_FBS,Normal,147.0,No,0.1,Upsloping,3.0,7.0,Cleveland,No
+56.0,Male,Asymptomatic,132.0,184.0,Normal_FBS,LV_Hypertrophy,105.0,Yes,2.1,Flat,1.0,6.0,Cleveland,Yes
+43.0,Male,Non_Anginal,130.0,315.0,Normal_FBS,Normal,162.0,No,1.9,Upsloping,1.0,3.0,Cleveland,No
+53.0,Male,Non_Anginal,130.0,246.0,High_FBS,LV_Hypertrophy,173.0,No,0.0,Upsloping,3.0,3.0,Cleveland,No
+48.0,Male,Asymptomatic,124.0,274.0,Normal_FBS,LV_Hypertrophy,166.0,No,0.5,Flat,0.0,7.0,Cleveland,Yes
+56.0,Female,Asymptomatic,134.0,409.0,Normal_FBS,LV_Hypertrophy,150.0,Yes,1.9,Flat,2.0,7.0,Cleveland,Yes
+42.0,Male,Typical_Angina,148.0,244.0,Normal_FBS,LV_Hypertrophy,178.0,No,0.8,Upsloping,2.0,3.0,Cleveland,No
+59.0,Male,Typical_Angina,178.0,270.0,Normal_FBS,LV_Hypertrophy,145.0,No,4.2,Downsloping,0.0,7.0,Cleveland,No
+60.0,Female,Asymptomatic,158.0,305.0,Normal_FBS,LV_Hypertrophy,161.0,No,0.0,Upsloping,0.0,3.0,Cleveland,Yes
+63.0,Female,Atypical_Angina,140.0,195.0,Normal_FBS,Normal,179.0,No,0.0,Upsloping,2.0,3.0,Cleveland,No
+42.0,Male,Non_Anginal,120.0,240.0,High_FBS,Normal,194.0,No,0.8,Downsloping,0.0,7.0,Cleveland,No
+66.0,Male,Atypical_Angina,160.0,246.0,Normal_FBS,Normal,120.0,Yes,0.0,Flat,3.0,6.0,Cleveland,Yes
+54.0,Male,Atypical_Angina,192.0,283.0,Normal_FBS,LV_Hypertrophy,195.0,No,0.0,Upsloping,1.0,7.0,Cleveland,Yes
+69.0,Male,Non_Anginal,140.0,254.0,Normal_FBS,LV_Hypertrophy,146.0,No,2.0,Flat,3.0,7.0,Cleveland,Yes
+50.0,Male,Non_Anginal,129.0,196.0,Normal_FBS,Normal,163.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+51.0,Male,Asymptomatic,140.0,298.0,Normal_FBS,Normal,122.0,Yes,4.2,Flat,3.0,7.0,Cleveland,Yes
+43.0,Male,Asymptomatic,132.0,247.0,High_FBS,LV_Hypertrophy,143.0,Yes,0.1,Flat,,7.0,Cleveland,Yes
+62.0,Female,Asymptomatic,138.0,294.0,High_FBS,Normal,106.0,No,1.9,Flat,3.0,3.0,Cleveland,Yes
+68.0,Female,Non_Anginal,120.0,211.0,Normal_FBS,LV_Hypertrophy,115.0,No,1.5,Flat,0.0,3.0,Cleveland,No
+67.0,Male,Asymptomatic,100.0,299.0,Normal_FBS,LV_Hypertrophy,125.0,Yes,0.9,Flat,2.0,3.0,Cleveland,Yes
+69.0,Male,Typical_Angina,160.0,234.0,High_FBS,LV_Hypertrophy,131.0,No,0.1,Flat,1.0,3.0,Cleveland,No
+45.0,Female,Asymptomatic,138.0,236.0,Normal_FBS,LV_Hypertrophy,152.0,Yes,0.2,Flat,0.0,3.0,Cleveland,No
+50.0,Female,Atypical_Angina,120.0,244.0,Normal_FBS,Normal,162.0,No,1.1,Upsloping,0.0,3.0,Cleveland,No
+59.0,Male,Typical_Angina,160.0,273.0,Normal_FBS,LV_Hypertrophy,125.0,No,0.0,Upsloping,0.0,3.0,Cleveland,Yes
+50.0,Female,Asymptomatic,110.0,254.0,Normal_FBS,LV_Hypertrophy,159.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+64.0,Female,Asymptomatic,180.0,325.0,Normal_FBS,Normal,154.0,Yes,0.0,Upsloping,0.0,3.0,Cleveland,No
+57.0,Male,Non_Anginal,150.0,126.0,High_FBS,Normal,173.0,No,0.2,Upsloping,1.0,7.0,Cleveland,No
+64.0,Female,Non_Anginal,140.0,313.0,Normal_FBS,Normal,133.0,No,0.2,Upsloping,0.0,7.0,Cleveland,No
+43.0,Male,Asymptomatic,110.0,211.0,Normal_FBS,Normal,161.0,No,0.0,Upsloping,0.0,7.0,Cleveland,No
+45.0,Male,Asymptomatic,142.0,309.0,Normal_FBS,LV_Hypertrophy,147.0,Yes,0.0,Flat,3.0,7.0,Cleveland,Yes
+58.0,Male,Asymptomatic,128.0,259.0,Normal_FBS,LV_Hypertrophy,130.0,Yes,3.0,Flat,2.0,7.0,Cleveland,Yes
+50.0,Male,Asymptomatic,144.0,200.0,Normal_FBS,LV_Hypertrophy,126.0,Yes,0.9,Flat,0.0,7.0,Cleveland,Yes
+55.0,Male,Atypical_Angina,130.0,262.0,Normal_FBS,Normal,155.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+62.0,Female,Asymptomatic,150.0,244.0,Normal_FBS,Normal,154.0,Yes,1.4,Flat,0.0,3.0,Cleveland,Yes
+37.0,Female,Non_Anginal,120.0,215.0,Normal_FBS,Normal,170.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+38.0,Male,Typical_Angina,120.0,231.0,Normal_FBS,Normal,182.0,Yes,3.8,Flat,0.0,7.0,Cleveland,Yes
+41.0,Male,Non_Anginal,130.0,214.0,Normal_FBS,LV_Hypertrophy,168.0,No,2.0,Flat,0.0,3.0,Cleveland,No
+66.0,Female,Asymptomatic,178.0,228.0,High_FBS,Normal,165.0,Yes,1.0,Flat,2.0,7.0,Cleveland,Yes
+52.0,Male,Asymptomatic,112.0,230.0,Normal_FBS,Normal,160.0,No,0.0,Upsloping,1.0,3.0,Cleveland,Yes
+56.0,Male,Typical_Angina,120.0,193.0,Normal_FBS,LV_Hypertrophy,162.0,No,1.9,Flat,0.0,7.0,Cleveland,No
+46.0,Female,Atypical_Angina,105.0,204.0,Normal_FBS,Normal,172.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+46.0,Female,Asymptomatic,138.0,243.0,Normal_FBS,LV_Hypertrophy,152.0,Yes,0.0,Flat,0.0,3.0,Cleveland,No
+64.0,Female,Asymptomatic,130.0,303.0,Normal_FBS,Normal,122.0,No,2.0,Flat,2.0,3.0,Cleveland,No
+59.0,Male,Asymptomatic,138.0,271.0,Normal_FBS,LV_Hypertrophy,182.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+41.0,Female,Non_Anginal,112.0,268.0,Normal_FBS,LV_Hypertrophy,172.0,Yes,0.0,Upsloping,0.0,3.0,Cleveland,No
+54.0,Female,Non_Anginal,108.0,267.0,Normal_FBS,LV_Hypertrophy,167.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+39.0,Female,Non_Anginal,94.0,199.0,Normal_FBS,Normal,179.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+53.0,Male,Asymptomatic,123.0,282.0,Normal_FBS,Normal,95.0,Yes,2.0,Flat,2.0,7.0,Cleveland,Yes
+63.0,Female,Asymptomatic,108.0,269.0,Normal_FBS,Normal,169.0,Yes,1.8,Flat,2.0,3.0,Cleveland,Yes
+34.0,Female,Atypical_Angina,118.0,210.0,Normal_FBS,Normal,192.0,No,0.7,Upsloping,0.0,3.0,Cleveland,No
+47.0,Male,Asymptomatic,112.0,204.0,Normal_FBS,Normal,143.0,No,0.1,Upsloping,0.0,3.0,Cleveland,No
+67.0,Female,Non_Anginal,152.0,277.0,Normal_FBS,Normal,172.0,No,0.0,Upsloping,1.0,3.0,Cleveland,No
+54.0,Male,Asymptomatic,110.0,206.0,Normal_FBS,LV_Hypertrophy,108.0,Yes,0.0,Flat,1.0,3.0,Cleveland,Yes
+66.0,Male,Asymptomatic,112.0,212.0,Normal_FBS,LV_Hypertrophy,132.0,Yes,0.1,Upsloping,1.0,3.0,Cleveland,Yes
+52.0,Female,Non_Anginal,136.0,196.0,Normal_FBS,LV_Hypertrophy,169.0,No,0.1,Flat,0.0,3.0,Cleveland,No
+55.0,Female,Asymptomatic,180.0,327.0,Normal_FBS,ST_T_Abnormality,117.0,Yes,3.4,Flat,0.0,3.0,Cleveland,Yes
+49.0,Male,Non_Anginal,118.0,149.0,Normal_FBS,LV_Hypertrophy,126.0,No,0.8,Upsloping,3.0,3.0,Cleveland,Yes
+74.0,Female,Atypical_Angina,120.0,269.0,Normal_FBS,LV_Hypertrophy,121.0,Yes,0.2,Upsloping,1.0,3.0,Cleveland,No
+54.0,Female,Non_Anginal,160.0,201.0,Normal_FBS,Normal,163.0,No,0.0,Upsloping,1.0,3.0,Cleveland,No
+54.0,Male,Asymptomatic,122.0,286.0,Normal_FBS,LV_Hypertrophy,116.0,Yes,3.2,Flat,2.0,3.0,Cleveland,Yes
+56.0,Male,Asymptomatic,130.0,283.0,High_FBS,LV_Hypertrophy,103.0,Yes,1.6,Downsloping,0.0,7.0,Cleveland,Yes
+46.0,Male,Asymptomatic,120.0,249.0,Normal_FBS,LV_Hypertrophy,144.0,No,0.8,Upsloping,0.0,7.0,Cleveland,Yes
+49.0,Female,Atypical_Angina,134.0,271.0,Normal_FBS,Normal,162.0,No,0.0,Flat,0.0,3.0,Cleveland,No
+42.0,Male,Atypical_Angina,120.0,295.0,Normal_FBS,Normal,162.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+41.0,Male,Atypical_Angina,110.0,235.0,Normal_FBS,Normal,153.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+41.0,Female,Atypical_Angina,126.0,306.0,Normal_FBS,Normal,163.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+49.0,Female,Asymptomatic,130.0,269.0,Normal_FBS,Normal,163.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+61.0,Male,Typical_Angina,134.0,234.0,Normal_FBS,Normal,145.0,No,2.6,Flat,2.0,3.0,Cleveland,Yes
+60.0,Female,Non_Anginal,120.0,178.0,High_FBS,Normal,96.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+67.0,Male,Asymptomatic,120.0,237.0,Normal_FBS,Normal,71.0,No,1.0,Flat,0.0,3.0,Cleveland,Yes
+58.0,Male,Asymptomatic,100.0,234.0,Normal_FBS,Normal,156.0,No,0.1,Upsloping,1.0,7.0,Cleveland,Yes
+47.0,Male,Asymptomatic,110.0,275.0,Normal_FBS,LV_Hypertrophy,118.0,Yes,1.0,Flat,1.0,3.0,Cleveland,Yes
+52.0,Male,Asymptomatic,125.0,212.0,Normal_FBS,Normal,168.0,No,1.0,Upsloping,2.0,7.0,Cleveland,Yes
+62.0,Male,Atypical_Angina,128.0,208.0,High_FBS,LV_Hypertrophy,140.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+57.0,Male,Asymptomatic,110.0,201.0,Normal_FBS,Normal,126.0,Yes,1.5,Flat,0.0,6.0,Cleveland,No
+58.0,Male,Asymptomatic,146.0,218.0,Normal_FBS,Normal,105.0,No,2.0,Flat,1.0,7.0,Cleveland,Yes
+64.0,Male,Asymptomatic,128.0,263.0,Normal_FBS,Normal,105.0,Yes,0.2,Flat,1.0,7.0,Cleveland,No
+51.0,Female,Non_Anginal,120.0,295.0,Normal_FBS,LV_Hypertrophy,157.0,No,0.6,Upsloping,0.0,3.0,Cleveland,No
+43.0,Male,Asymptomatic,115.0,303.0,Normal_FBS,Normal,181.0,No,1.2,Flat,0.0,3.0,Cleveland,No
+42.0,Female,Non_Anginal,120.0,209.0,Normal_FBS,Normal,173.0,No,0.0,Flat,0.0,3.0,Cleveland,No
+67.0,Female,Asymptomatic,106.0,223.0,Normal_FBS,Normal,142.0,No,0.3,Upsloping,2.0,3.0,Cleveland,No
+76.0,Female,Non_Anginal,140.0,197.0,Normal_FBS,ST_T_Abnormality,116.0,No,1.1,Flat,0.0,3.0,Cleveland,No
+70.0,Male,Atypical_Angina,156.0,245.0,Normal_FBS,LV_Hypertrophy,143.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+57.0,Male,Atypical_Angina,124.0,261.0,Normal_FBS,Normal,141.0,No,0.3,Upsloping,0.0,7.0,Cleveland,Yes
+44.0,Female,Non_Anginal,118.0,242.0,Normal_FBS,Normal,149.0,No,0.3,Flat,1.0,3.0,Cleveland,No
+58.0,Female,Atypical_Angina,136.0,319.0,High_FBS,LV_Hypertrophy,152.0,No,0.0,Upsloping,2.0,3.0,Cleveland,Yes
+60.0,Female,Typical_Angina,150.0,240.0,Normal_FBS,Normal,171.0,No,0.9,Upsloping,0.0,3.0,Cleveland,No
+44.0,Male,Non_Anginal,120.0,226.0,Normal_FBS,Normal,169.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+61.0,Male,Asymptomatic,138.0,166.0,Normal_FBS,LV_Hypertrophy,125.0,Yes,3.6,Flat,1.0,3.0,Cleveland,Yes
+42.0,Male,Asymptomatic,136.0,315.0,Normal_FBS,Normal,125.0,Yes,1.8,Flat,0.0,6.0,Cleveland,Yes
+52.0,Male,Asymptomatic,128.0,204.0,High_FBS,Normal,156.0,Yes,1.0,Flat,0.0,,Cleveland,Yes
+59.0,Male,Non_Anginal,126.0,218.0,High_FBS,Normal,134.0,No,2.2,Flat,1.0,6.0,Cleveland,Yes
+40.0,Male,Asymptomatic,152.0,223.0,Normal_FBS,Normal,181.0,No,0.0,Upsloping,0.0,7.0,Cleveland,Yes
+42.0,Male,Non_Anginal,130.0,180.0,Normal_FBS,Normal,150.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+61.0,Male,Asymptomatic,140.0,207.0,Normal_FBS,LV_Hypertrophy,138.0,Yes,1.9,Upsloping,1.0,7.0,Cleveland,Yes
+66.0,Male,Asymptomatic,160.0,228.0,Normal_FBS,LV_Hypertrophy,138.0,No,2.3,Upsloping,0.0,6.0,Cleveland,No
+46.0,Male,Asymptomatic,140.0,311.0,Normal_FBS,Normal,120.0,Yes,1.8,Flat,2.0,7.0,Cleveland,Yes
+71.0,Female,Asymptomatic,112.0,149.0,Normal_FBS,Normal,125.0,No,1.6,Flat,0.0,3.0,Cleveland,No
+59.0,Male,Typical_Angina,134.0,204.0,Normal_FBS,Normal,162.0,No,0.8,Upsloping,2.0,3.0,Cleveland,Yes
+64.0,Male,Typical_Angina,170.0,227.0,Normal_FBS,LV_Hypertrophy,155.0,No,0.6,Flat,0.0,7.0,Cleveland,No
+66.0,Female,Non_Anginal,146.0,278.0,Normal_FBS,LV_Hypertrophy,152.0,No,0.0,Flat,1.0,3.0,Cleveland,No
+39.0,Female,Non_Anginal,138.0,220.0,Normal_FBS,Normal,152.0,No,0.0,Flat,0.0,3.0,Cleveland,No
+57.0,Male,Atypical_Angina,154.0,232.0,Normal_FBS,LV_Hypertrophy,164.0,No,0.0,Upsloping,1.0,3.0,Cleveland,Yes
+58.0,Female,Asymptomatic,130.0,197.0,Normal_FBS,Normal,131.0,No,0.6,Flat,0.0,3.0,Cleveland,No
+57.0,Male,Asymptomatic,110.0,335.0,Normal_FBS,Normal,143.0,Yes,3.0,Flat,1.0,7.0,Cleveland,Yes
+47.0,Male,Non_Anginal,130.0,253.0,Normal_FBS,Normal,179.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+55.0,Female,Asymptomatic,128.0,205.0,Normal_FBS,ST_T_Abnormality,130.0,Yes,2.0,Flat,1.0,7.0,Cleveland,Yes
+35.0,Male,Atypical_Angina,122.0,192.0,Normal_FBS,Normal,174.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+61.0,Male,Asymptomatic,148.0,203.0,Normal_FBS,Normal,161.0,No,0.0,Upsloping,1.0,7.0,Cleveland,Yes
+58.0,Male,Asymptomatic,114.0,318.0,Normal_FBS,ST_T_Abnormality,140.0,No,4.4,Downsloping,3.0,6.0,Cleveland,Yes
+58.0,Female,Asymptomatic,170.0,225.0,High_FBS,LV_Hypertrophy,146.0,Yes,2.8,Flat,2.0,6.0,Cleveland,Yes
+58.0,Male,Atypical_Angina,125.0,220.0,Normal_FBS,Normal,144.0,No,0.4,Flat,,7.0,Cleveland,No
+56.0,Male,Atypical_Angina,130.0,221.0,Normal_FBS,LV_Hypertrophy,163.0,No,0.0,Upsloping,0.0,7.0,Cleveland,No
+56.0,Male,Atypical_Angina,120.0,240.0,Normal_FBS,Normal,169.0,No,0.0,Downsloping,0.0,3.0,Cleveland,No
+67.0,Male,Non_Anginal,152.0,212.0,Normal_FBS,LV_Hypertrophy,150.0,No,0.8,Flat,0.0,7.0,Cleveland,Yes
+55.0,Female,Atypical_Angina,132.0,342.0,Normal_FBS,Normal,166.0,No,1.2,Upsloping,0.0,3.0,Cleveland,No
+44.0,Male,Asymptomatic,120.0,169.0,Normal_FBS,Normal,144.0,Yes,2.8,Downsloping,0.0,6.0,Cleveland,Yes
+63.0,Male,Asymptomatic,140.0,187.0,Normal_FBS,LV_Hypertrophy,144.0,Yes,4.0,Upsloping,2.0,7.0,Cleveland,Yes
+63.0,Female,Asymptomatic,124.0,197.0,Normal_FBS,Normal,136.0,Yes,0.0,Flat,0.0,3.0,Cleveland,Yes
+41.0,Male,Atypical_Angina,120.0,157.0,Normal_FBS,Normal,182.0,No,0.0,Upsloping,0.0,3.0,Cleveland,No
+59.0,Male,Asymptomatic,164.0,176.0,High_FBS,LV_Hypertrophy,90.0,No,1.0,Flat,2.0,6.0,Cleveland,Yes
+57.0,Female,Asymptomatic,140.0,241.0,Normal_FBS,Normal,123.0,Yes,0.2,Flat,0.0,7.0,Cleveland,Yes
+45.0,Male,Typical_Angina,110.0,264.0,Normal_FBS,Normal,132.0,No,1.2,Flat,0.0,7.0,Cleveland,Yes
+68.0,Male,Asymptomatic,144.0,193.0,High_FBS,Normal,141.0,No,3.4,Flat,2.0,7.0,Cleveland,Yes
+57.0,Male,Asymptomatic,130.0,131.0,Normal_FBS,Normal,115.0,Yes,1.2,Flat,1.0,7.0,Cleveland,Yes
+57.0,Female,Atypical_Angina,130.0,236.0,Normal_FBS,LV_Hypertrophy,174.0,No,0.0,Flat,1.0,3.0,Cleveland,Yes
+38.0,Male,Non_Anginal,138.0,175.0,Normal_FBS,Normal,173.0,No,0.0,Upsloping,,3.0,Cleveland,No
+28.0,Male,Atypical_Angina,130.0,132.0,Normal_FBS,LV_Hypertrophy,185.0,No,0.0,,,,Hungarian,No
+29.0,Male,Atypical_Angina,120.0,243.0,Normal_FBS,Normal,160.0,No,0.0,,,,Hungarian,No
+29.0,Male,Atypical_Angina,140.0,,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,No
+30.0,Female,Typical_Angina,170.0,237.0,Normal_FBS,ST_T_Abnormality,170.0,No,0.0,,,6.0,Hungarian,No
+31.0,Female,Atypical_Angina,100.0,219.0,Normal_FBS,ST_T_Abnormality,150.0,No,0.0,,,,Hungarian,No
+32.0,Female,Atypical_Angina,105.0,198.0,Normal_FBS,Normal,165.0,No,0.0,,,,Hungarian,No
+32.0,Male,Atypical_Angina,110.0,225.0,Normal_FBS,Normal,184.0,No,0.0,,,,Hungarian,No
+32.0,Male,Atypical_Angina,125.0,254.0,Normal_FBS,Normal,155.0,No,0.0,,,,Hungarian,No
+33.0,Male,Non_Anginal,120.0,298.0,Normal_FBS,Normal,185.0,No,0.0,,,,Hungarian,No
+34.0,Female,Atypical_Angina,130.0,161.0,Normal_FBS,Normal,190.0,No,0.0,,,,Hungarian,No
+34.0,Male,Atypical_Angina,150.0,214.0,Normal_FBS,ST_T_Abnormality,168.0,No,0.0,,,,Hungarian,No
+34.0,Male,Atypical_Angina,98.0,220.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+35.0,Female,Typical_Angina,120.0,160.0,Normal_FBS,ST_T_Abnormality,185.0,No,0.0,,,,Hungarian,No
+35.0,Female,Asymptomatic,140.0,167.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+35.0,Male,Atypical_Angina,120.0,308.0,Normal_FBS,LV_Hypertrophy,180.0,No,0.0,,,,Hungarian,No
+35.0,Male,Atypical_Angina,150.0,264.0,Normal_FBS,Normal,168.0,No,0.0,,,,Hungarian,No
+36.0,Male,Atypical_Angina,120.0,166.0,Normal_FBS,Normal,180.0,No,0.0,,,,Hungarian,No
+36.0,Male,Non_Anginal,112.0,340.0,Normal_FBS,Normal,184.0,No,1.0,Flat,,3.0,Hungarian,No
+36.0,Male,Non_Anginal,130.0,209.0,Normal_FBS,Normal,178.0,No,0.0,,,,Hungarian,No
+36.0,Male,Non_Anginal,150.0,160.0,Normal_FBS,Normal,172.0,No,0.0,,,,Hungarian,No
+37.0,Female,Atypical_Angina,120.0,260.0,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,No
+37.0,Female,Non_Anginal,130.0,211.0,Normal_FBS,Normal,142.0,No,0.0,,,,Hungarian,No
+37.0,Female,Asymptomatic,130.0,173.0,Normal_FBS,ST_T_Abnormality,184.0,No,0.0,,,,Hungarian,No
+37.0,Male,Atypical_Angina,130.0,283.0,Normal_FBS,ST_T_Abnormality,98.0,No,0.0,,,,Hungarian,No
+37.0,Male,Non_Anginal,130.0,194.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+37.0,Male,Asymptomatic,120.0,223.0,Normal_FBS,Normal,168.0,No,0.0,,,3.0,Hungarian,No
+37.0,Male,Asymptomatic,130.0,315.0,Normal_FBS,Normal,158.0,No,0.0,,,,Hungarian,No
+38.0,Female,Atypical_Angina,120.0,275.0,,Normal,129.0,No,0.0,,,,Hungarian,No
+38.0,Male,Atypical_Angina,140.0,297.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+38.0,Male,Non_Anginal,145.0,292.0,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,No
+39.0,Female,Non_Anginal,110.0,182.0,Normal_FBS,ST_T_Abnormality,180.0,No,0.0,,,,Hungarian,No
+39.0,Male,Atypical_Angina,120.0,,Normal_FBS,ST_T_Abnormality,146.0,No,2.0,Upsloping,,,Hungarian,No
+39.0,Male,Atypical_Angina,120.0,200.0,Normal_FBS,Normal,160.0,Yes,1.0,Flat,,,Hungarian,No
+39.0,Male,Atypical_Angina,120.0,204.0,Normal_FBS,Normal,145.0,No,0.0,,,,Hungarian,No
+39.0,Male,Atypical_Angina,130.0,,Normal_FBS,Normal,120.0,No,0.0,,,,Hungarian,No
+39.0,Male,Atypical_Angina,190.0,241.0,Normal_FBS,Normal,106.0,No,0.0,,,,Hungarian,No
+39.0,Male,Non_Anginal,120.0,339.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,No
+39.0,Male,Non_Anginal,160.0,147.0,High_FBS,Normal,160.0,No,0.0,,,,Hungarian,No
+39.0,Male,Asymptomatic,110.0,273.0,Normal_FBS,Normal,132.0,No,0.0,,,,Hungarian,No
+39.0,Male,Asymptomatic,130.0,307.0,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,No
+40.0,Male,Atypical_Angina,130.0,275.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+40.0,Male,Atypical_Angina,140.0,289.0,Normal_FBS,Normal,172.0,No,0.0,,,,Hungarian,No
+40.0,Male,Non_Anginal,130.0,215.0,Normal_FBS,Normal,138.0,No,0.0,,,,Hungarian,No
+40.0,Male,Non_Anginal,130.0,281.0,Normal_FBS,Normal,167.0,No,0.0,,,,Hungarian,No
+40.0,Male,Non_Anginal,140.0,,Normal_FBS,Normal,188.0,No,0.0,,,,Hungarian,No
+41.0,Female,Atypical_Angina,110.0,250.0,Normal_FBS,ST_T_Abnormality,142.0,No,0.0,,,,Hungarian,No
+41.0,Female,Atypical_Angina,125.0,184.0,Normal_FBS,Normal,180.0,No,0.0,,,,Hungarian,No
+41.0,Female,Atypical_Angina,130.0,245.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+41.0,Male,Atypical_Angina,120.0,291.0,Normal_FBS,ST_T_Abnormality,160.0,No,0.0,,,,Hungarian,No
+41.0,Male,Atypical_Angina,120.0,295.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,No
+41.0,Male,Atypical_Angina,125.0,269.0,Normal_FBS,Normal,144.0,No,0.0,,,,Hungarian,No
+41.0,Male,Asymptomatic,112.0,250.0,Normal_FBS,Normal,142.0,No,0.0,,,,Hungarian,No
+42.0,Female,Non_Anginal,115.0,211.0,Normal_FBS,ST_T_Abnormality,137.0,No,0.0,,,,Hungarian,No
+42.0,Male,Atypical_Angina,120.0,196.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+42.0,Male,Atypical_Angina,120.0,198.0,Normal_FBS,Normal,155.0,No,0.0,,,,Hungarian,No
+42.0,Male,Atypical_Angina,150.0,268.0,Normal_FBS,Normal,136.0,No,0.0,,,,Hungarian,No
+42.0,Male,Non_Anginal,120.0,228.0,Normal_FBS,Normal,152.0,Yes,1.5,Flat,,,Hungarian,No
+42.0,Male,Non_Anginal,160.0,147.0,Normal_FBS,Normal,146.0,No,0.0,,,,Hungarian,No
+42.0,Male,Asymptomatic,140.0,358.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,No
+43.0,Female,Typical_Angina,100.0,223.0,Normal_FBS,Normal,142.0,No,0.0,,,,Hungarian,No
+43.0,Female,Atypical_Angina,120.0,201.0,Normal_FBS,Normal,165.0,No,0.0,,,,Hungarian,No
+43.0,Female,Atypical_Angina,120.0,215.0,Normal_FBS,ST_T_Abnormality,175.0,No,0.0,,,,Hungarian,No
+43.0,Female,Atypical_Angina,120.0,249.0,Normal_FBS,ST_T_Abnormality,176.0,No,0.0,,,,Hungarian,No
+43.0,Female,Atypical_Angina,120.0,266.0,Normal_FBS,Normal,118.0,No,0.0,,,,Hungarian,No
+43.0,Female,Atypical_Angina,150.0,186.0,Normal_FBS,Normal,154.0,No,0.0,,,,Hungarian,No
+43.0,Female,Non_Anginal,150.0,,Normal_FBS,Normal,175.0,No,0.0,,,3.0,Hungarian,No
+43.0,Male,Atypical_Angina,142.0,207.0,Normal_FBS,Normal,138.0,No,0.0,,,,Hungarian,No
+44.0,Female,Asymptomatic,120.0,218.0,Normal_FBS,ST_T_Abnormality,115.0,No,0.0,,,,Hungarian,No
+44.0,Male,Atypical_Angina,120.0,184.0,Normal_FBS,Normal,142.0,No,1.0,Flat,,,Hungarian,No
+44.0,Male,Atypical_Angina,130.0,215.0,Normal_FBS,Normal,135.0,No,0.0,,,,Hungarian,No
+44.0,Male,Asymptomatic,150.0,412.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,No
+45.0,Female,Atypical_Angina,130.0,237.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,No
+45.0,Female,Atypical_Angina,180.0,,Normal_FBS,Normal,180.0,No,0.0,,,,Hungarian,No
+45.0,Female,Asymptomatic,132.0,297.0,Normal_FBS,Normal,144.0,No,0.0,,,,Hungarian,No
+45.0,Male,Atypical_Angina,140.0,224.0,High_FBS,Normal,122.0,No,0.0,,,,Hungarian,No
+45.0,Male,Non_Anginal,135.0,,Normal_FBS,Normal,110.0,No,0.0,,,,Hungarian,No
+45.0,Male,Asymptomatic,120.0,225.0,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,No
+45.0,Male,Asymptomatic,140.0,224.0,Normal_FBS,Normal,144.0,No,0.0,,,,Hungarian,No
+46.0,Female,Asymptomatic,130.0,238.0,Normal_FBS,Normal,90.0,No,0.0,,,,Hungarian,No
+46.0,Male,Atypical_Angina,140.0,275.0,Normal_FBS,Normal,165.0,Yes,0.0,,,,Hungarian,No
+46.0,Male,Non_Anginal,120.0,230.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+46.0,Male,Non_Anginal,150.0,163.0,,Normal,116.0,No,0.0,,,,Hungarian,No
+46.0,Male,Asymptomatic,110.0,238.0,Normal_FBS,ST_T_Abnormality,140.0,Yes,1.0,Flat,,3.0,Hungarian,No
+46.0,Male,Asymptomatic,110.0,240.0,Normal_FBS,ST_T_Abnormality,140.0,No,0.0,,,3.0,Hungarian,No
+46.0,Male,Asymptomatic,180.0,280.0,Normal_FBS,ST_T_Abnormality,120.0,No,0.0,,,,Hungarian,No
+47.0,Female,Atypical_Angina,140.0,257.0,Normal_FBS,Normal,135.0,No,1.0,Upsloping,,,Hungarian,No
+47.0,Female,Non_Anginal,130.0,,Normal_FBS,Normal,145.0,No,2.0,Flat,,,Hungarian,No
+47.0,Male,Typical_Angina,110.0,249.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+47.0,Male,Atypical_Angina,160.0,263.0,Normal_FBS,Normal,174.0,No,0.0,,,,Hungarian,No
+47.0,Male,Asymptomatic,140.0,276.0,High_FBS,Normal,125.0,Yes,0.0,,,,Hungarian,No
+48.0,Female,Atypical_Angina,,308.0,Normal_FBS,ST_T_Abnormality,,,2.0,Upsloping,,,Hungarian,No
+48.0,Female,Atypical_Angina,120.0,,High_FBS,ST_T_Abnormality,148.0,No,0.0,,,,Hungarian,No
+48.0,Female,Atypical_Angina,120.0,284.0,Normal_FBS,Normal,120.0,No,0.0,,,,Hungarian,No
+48.0,Female,Non_Anginal,120.0,195.0,Normal_FBS,Normal,125.0,No,0.0,,,,Hungarian,No
+48.0,Female,Asymptomatic,108.0,163.0,Normal_FBS,Normal,175.0,No,2.0,Upsloping,,,Hungarian,No
+48.0,Female,Asymptomatic,120.0,254.0,Normal_FBS,ST_T_Abnormality,110.0,No,0.0,,,,Hungarian,No
+48.0,Female,Asymptomatic,150.0,227.0,Normal_FBS,Normal,130.0,Yes,1.0,Flat,,,Hungarian,No
+48.0,Male,Atypical_Angina,100.0,,Normal_FBS,Normal,100.0,No,0.0,,,,Hungarian,No
+48.0,Male,Atypical_Angina,130.0,245.0,Normal_FBS,Normal,160.0,No,0.0,,,,Hungarian,No
+48.0,Male,Atypical_Angina,140.0,238.0,Normal_FBS,Normal,118.0,No,0.0,,,,Hungarian,No
+48.0,Male,Non_Anginal,110.0,211.0,Normal_FBS,Normal,138.0,No,0.0,,,6.0,Hungarian,No
+49.0,Female,Atypical_Angina,110.0,,Normal_FBS,Normal,160.0,No,0.0,,,,Hungarian,No
+49.0,Female,Atypical_Angina,110.0,,Normal_FBS,Normal,160.0,No,0.0,,,,Hungarian,No
+49.0,Female,Atypical_Angina,124.0,201.0,Normal_FBS,Normal,164.0,No,0.0,,,,Hungarian,No
+49.0,Female,Non_Anginal,130.0,207.0,Normal_FBS,ST_T_Abnormality,135.0,No,0.0,,,,Hungarian,No
+49.0,Male,Atypical_Angina,100.0,253.0,Normal_FBS,Normal,174.0,No,0.0,,,,Hungarian,No
+49.0,Male,Non_Anginal,140.0,187.0,Normal_FBS,Normal,172.0,No,0.0,,,,Hungarian,No
+49.0,Male,Asymptomatic,120.0,297.0,,Normal,132.0,No,1.0,Flat,,,Hungarian,No
+49.0,Male,Asymptomatic,140.0,,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,No
+50.0,Female,Atypical_Angina,110.0,202.0,Normal_FBS,Normal,145.0,No,0.0,,,,Hungarian,No
+50.0,Female,Asymptomatic,120.0,328.0,Normal_FBS,Normal,110.0,Yes,1.0,Flat,,,Hungarian,No
+50.0,Male,Atypical_Angina,120.0,168.0,Normal_FBS,Normal,160.0,No,0.0,,0.0,,Hungarian,No
+50.0,Male,Atypical_Angina,140.0,216.0,Normal_FBS,Normal,170.0,No,0.0,,,3.0,Hungarian,No
+50.0,Male,Atypical_Angina,170.0,209.0,Normal_FBS,ST_T_Abnormality,116.0,No,0.0,,,,Hungarian,No
+50.0,Male,Asymptomatic,140.0,129.0,Normal_FBS,Normal,135.0,No,0.0,,,,Hungarian,No
+50.0,Male,Asymptomatic,150.0,215.0,Normal_FBS,Normal,140.0,Yes,0.0,,,,Hungarian,No
+51.0,Female,Atypical_Angina,160.0,194.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,No
+51.0,Female,Non_Anginal,110.0,190.0,Normal_FBS,Normal,120.0,No,0.0,,,,Hungarian,No
+51.0,Female,Non_Anginal,130.0,220.0,Normal_FBS,Normal,160.0,Yes,2.0,Upsloping,,,Hungarian,No
+51.0,Female,Non_Anginal,150.0,200.0,Normal_FBS,Normal,120.0,No,0.5,Upsloping,,,Hungarian,No
+51.0,Male,Atypical_Angina,125.0,188.0,Normal_FBS,Normal,145.0,No,0.0,,,,Hungarian,No
+51.0,Male,Atypical_Angina,130.0,224.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+51.0,Male,Asymptomatic,130.0,179.0,Normal_FBS,Normal,100.0,No,0.0,,,7.0,Hungarian,No
+52.0,Female,Atypical_Angina,120.0,210.0,Normal_FBS,Normal,148.0,No,0.0,,,,Hungarian,No
+52.0,Female,Atypical_Angina,140.0,,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,No
+52.0,Female,Non_Anginal,125.0,272.0,Normal_FBS,Normal,139.0,No,0.0,,,,Hungarian,No
+52.0,Female,Asymptomatic,130.0,180.0,Normal_FBS,Normal,140.0,Yes,1.5,Flat,,,Hungarian,No
+52.0,Male,Atypical_Angina,120.0,284.0,Normal_FBS,Normal,118.0,No,0.0,,,,Hungarian,No
+52.0,Male,Atypical_Angina,140.0,100.0,Normal_FBS,Normal,138.0,Yes,0.0,,,,Hungarian,No
+52.0,Male,Atypical_Angina,160.0,196.0,Normal_FBS,Normal,165.0,No,0.0,,,,Hungarian,No
+52.0,Male,Non_Anginal,140.0,259.0,Normal_FBS,ST_T_Abnormality,170.0,No,0.0,,,,Hungarian,No
+53.0,Female,Atypical_Angina,113.0,468.0,,Normal,127.0,No,0.0,,,,Hungarian,No
+53.0,Female,Atypical_Angina,140.0,216.0,Normal_FBS,Normal,142.0,Yes,2.0,Flat,,,Hungarian,No
+53.0,Female,Non_Anginal,120.0,274.0,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,No
+53.0,Male,Atypical_Angina,120.0,,Normal_FBS,Normal,132.0,No,0.0,,,,Hungarian,No
+53.0,Male,Atypical_Angina,140.0,320.0,Normal_FBS,Normal,162.0,No,0.0,,,,Hungarian,No
+53.0,Male,Non_Anginal,120.0,195.0,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,No
+53.0,Male,Asymptomatic,124.0,260.0,Normal_FBS,ST_T_Abnormality,112.0,Yes,3.0,Flat,,,Hungarian,No
+53.0,Male,Asymptomatic,130.0,182.0,Normal_FBS,Normal,148.0,No,0.0,,,,Hungarian,No
+53.0,Male,Asymptomatic,140.0,243.0,Normal_FBS,Normal,155.0,No,0.0,,,,Hungarian,No
+54.0,Female,Atypical_Angina,120.0,221.0,Normal_FBS,Normal,138.0,No,1.0,Upsloping,,,Hungarian,No
+54.0,Female,Atypical_Angina,120.0,230.0,High_FBS,Normal,140.0,No,0.0,,,,Hungarian,No
+54.0,Female,Atypical_Angina,120.0,273.0,Normal_FBS,Normal,150.0,No,1.5,Flat,,,Hungarian,No
+54.0,Female,Atypical_Angina,130.0,253.0,Normal_FBS,ST_T_Abnormality,155.0,No,0.0,,,,Hungarian,No
+54.0,Female,Atypical_Angina,140.0,309.0,,ST_T_Abnormality,140.0,No,0.0,,,,Hungarian,No
+54.0,Female,Atypical_Angina,150.0,230.0,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,No
+54.0,Female,Atypical_Angina,160.0,312.0,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,No
+54.0,Male,Typical_Angina,120.0,171.0,Normal_FBS,Normal,137.0,No,2.0,Upsloping,,,Hungarian,No
+54.0,Male,Atypical_Angina,110.0,208.0,Normal_FBS,Normal,142.0,No,0.0,,,,Hungarian,No
+54.0,Male,Atypical_Angina,120.0,238.0,Normal_FBS,Normal,154.0,No,0.0,,,,Hungarian,No
+54.0,Male,Atypical_Angina,120.0,246.0,Normal_FBS,Normal,110.0,No,0.0,,,,Hungarian,No
+54.0,Male,Atypical_Angina,160.0,195.0,Normal_FBS,ST_T_Abnormality,130.0,No,1.0,Upsloping,,,Hungarian,No
+54.0,Male,Atypical_Angina,160.0,305.0,Normal_FBS,Normal,175.0,No,0.0,,,,Hungarian,No
+54.0,Male,Non_Anginal,120.0,217.0,Normal_FBS,Normal,137.0,No,0.0,,,,Hungarian,No
+54.0,Male,Non_Anginal,150.0,,Normal_FBS,Normal,122.0,No,0.0,,,,Hungarian,No
+54.0,Male,Asymptomatic,150.0,365.0,Normal_FBS,ST_T_Abnormality,134.0,No,1.0,Upsloping,,,Hungarian,No
+55.0,Female,Atypical_Angina,110.0,344.0,Normal_FBS,ST_T_Abnormality,160.0,No,0.0,,,,Hungarian,No
+55.0,Female,Atypical_Angina,122.0,320.0,Normal_FBS,Normal,155.0,No,0.0,,,,Hungarian,No
+55.0,Female,Atypical_Angina,130.0,394.0,Normal_FBS,LV_Hypertrophy,150.0,No,0.0,,,,Hungarian,No
+55.0,Male,Atypical_Angina,120.0,256.0,High_FBS,Normal,137.0,No,0.0,,,7.0,Hungarian,No
+55.0,Male,Atypical_Angina,140.0,196.0,Normal_FBS,Normal,150.0,No,0.0,,,7.0,Hungarian,No
+55.0,Male,Atypical_Angina,145.0,326.0,Normal_FBS,Normal,155.0,No,0.0,,,,Hungarian,No
+55.0,Male,Non_Anginal,110.0,277.0,Normal_FBS,Normal,160.0,No,0.0,,,,Hungarian,No
+55.0,Male,Non_Anginal,120.0,220.0,Normal_FBS,LV_Hypertrophy,134.0,No,0.0,,,,Hungarian,No
+55.0,Male,Asymptomatic,120.0,270.0,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,No
+55.0,Male,Asymptomatic,140.0,229.0,Normal_FBS,Normal,110.0,Yes,0.5,Flat,,,Hungarian,No
+56.0,Female,Non_Anginal,130.0,219.0,,ST_T_Abnormality,164.0,No,0.0,,,7.0,Hungarian,No
+56.0,Male,Atypical_Angina,130.0,184.0,Normal_FBS,Normal,100.0,No,0.0,,,,Hungarian,No
+56.0,Male,Non_Anginal,130.0,,Normal_FBS,Normal,114.0,No,0.0,,,,Hungarian,No
+56.0,Male,Non_Anginal,130.0,276.0,Normal_FBS,Normal,128.0,Yes,1.0,Upsloping,,6.0,Hungarian,No
+56.0,Male,Asymptomatic,120.0,85.0,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,No
+57.0,Female,Typical_Angina,130.0,308.0,Normal_FBS,Normal,98.0,No,1.0,Flat,,,Hungarian,No
+57.0,Female,Asymptomatic,180.0,347.0,Normal_FBS,ST_T_Abnormality,126.0,Yes,0.8,Flat,,,Hungarian,No
+57.0,Male,Atypical_Angina,140.0,260.0,High_FBS,Normal,140.0,No,0.0,,,6.0,Hungarian,No
+58.0,Male,Atypical_Angina,130.0,230.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+58.0,Male,Atypical_Angina,130.0,251.0,Normal_FBS,Normal,110.0,No,0.0,,,,Hungarian,No
+58.0,Male,Non_Anginal,140.0,179.0,Normal_FBS,Normal,160.0,No,0.0,,,,Hungarian,No
+58.0,Male,Asymptomatic,135.0,222.0,Normal_FBS,Normal,100.0,No,0.0,,,,Hungarian,No
+59.0,Female,Atypical_Angina,130.0,188.0,Normal_FBS,Normal,124.0,No,1.0,Flat,,,Hungarian,No
+59.0,Male,Atypical_Angina,140.0,287.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,No
+59.0,Male,Non_Anginal,130.0,318.0,Normal_FBS,Normal,120.0,Yes,1.0,Flat,,3.0,Hungarian,No
+59.0,Male,Non_Anginal,180.0,213.0,Normal_FBS,Normal,100.0,No,0.0,,,,Hungarian,No
+59.0,Male,Asymptomatic,140.0,,Normal_FBS,Normal,140.0,No,0.0,,0.0,,Hungarian,No
+60.0,Male,Non_Anginal,120.0,246.0,Normal_FBS,LV_Hypertrophy,135.0,No,0.0,,,,Hungarian,No
+61.0,Female,Asymptomatic,130.0,294.0,Normal_FBS,ST_T_Abnormality,120.0,Yes,1.0,Flat,,,Hungarian,No
+61.0,Male,Asymptomatic,125.0,292.0,Normal_FBS,ST_T_Abnormality,115.0,Yes,0.0,,,,Hungarian,No
+62.0,Female,Typical_Angina,160.0,193.0,Normal_FBS,Normal,116.0,No,0.0,,,,Hungarian,No
+62.0,Male,Atypical_Angina,140.0,271.0,Normal_FBS,Normal,152.0,No,1.0,Upsloping,,,Hungarian,No
+31.0,Male,Asymptomatic,120.0,270.0,Normal_FBS,Normal,153.0,Yes,1.5,Flat,,,Hungarian,Yes
+33.0,Female,Asymptomatic,100.0,246.0,Normal_FBS,Normal,150.0,Yes,1.0,Flat,,,Hungarian,Yes
+34.0,Male,Typical_Angina,140.0,156.0,Normal_FBS,Normal,180.0,No,0.0,,,,Hungarian,Yes
+35.0,Male,Atypical_Angina,110.0,257.0,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,Yes
+36.0,Male,Atypical_Angina,120.0,267.0,Normal_FBS,Normal,160.0,No,3.0,Flat,,,Hungarian,Yes
+37.0,Male,Asymptomatic,140.0,207.0,Normal_FBS,Normal,130.0,Yes,1.5,Flat,,,Hungarian,Yes
+38.0,Male,Asymptomatic,110.0,196.0,Normal_FBS,Normal,166.0,No,0.0,,,,Hungarian,Yes
+38.0,Male,Asymptomatic,120.0,282.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,Yes
+38.0,Male,Asymptomatic,92.0,117.0,Normal_FBS,Normal,134.0,Yes,2.5,Flat,,,Hungarian,Yes
+40.0,Male,Asymptomatic,120.0,466.0,,Normal,152.0,Yes,1.0,Flat,,6.0,Hungarian,Yes
+41.0,Male,Asymptomatic,110.0,289.0,Normal_FBS,Normal,170.0,No,0.0,,,6.0,Hungarian,Yes
+41.0,Male,Asymptomatic,120.0,237.0,,Normal,138.0,Yes,1.0,Flat,,,Hungarian,Yes
+43.0,Male,Asymptomatic,150.0,247.0,Normal_FBS,Normal,130.0,Yes,2.0,Flat,,,Hungarian,Yes
+46.0,Male,Asymptomatic,110.0,202.0,Normal_FBS,Normal,150.0,Yes,0.0,,,,Hungarian,Yes
+46.0,Male,Asymptomatic,118.0,186.0,Normal_FBS,Normal,124.0,No,0.0,,,7.0,Hungarian,Yes
+46.0,Male,Asymptomatic,120.0,277.0,Normal_FBS,Normal,125.0,Yes,1.0,Flat,,,Hungarian,Yes
+47.0,Male,Non_Anginal,140.0,193.0,Normal_FBS,Normal,145.0,Yes,1.0,Flat,,,Hungarian,Yes
+47.0,Male,Asymptomatic,150.0,226.0,Normal_FBS,Normal,98.0,Yes,1.5,Flat,0.0,7.0,Hungarian,Yes
+48.0,Male,Asymptomatic,106.0,263.0,High_FBS,Normal,110.0,No,0.0,,,,Hungarian,Yes
+48.0,Male,Asymptomatic,120.0,260.0,Normal_FBS,Normal,115.0,No,2.0,Flat,,,Hungarian,Yes
+48.0,Male,Asymptomatic,160.0,268.0,Normal_FBS,Normal,103.0,Yes,1.0,Flat,,,Hungarian,Yes
+49.0,Female,Non_Anginal,160.0,180.0,Normal_FBS,Normal,156.0,No,1.0,Flat,,,Hungarian,Yes
+49.0,Male,Non_Anginal,115.0,265.0,Normal_FBS,Normal,175.0,No,0.0,,,,Hungarian,Yes
+49.0,Male,Asymptomatic,130.0,206.0,Normal_FBS,Normal,170.0,No,0.0,,,,Hungarian,Yes
+50.0,Female,Non_Anginal,140.0,288.0,Normal_FBS,Normal,140.0,Yes,0.0,,,7.0,Hungarian,Yes
+50.0,Male,Asymptomatic,145.0,264.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,Yes
+51.0,Female,Asymptomatic,160.0,303.0,Normal_FBS,Normal,150.0,Yes,1.0,Flat,,,Hungarian,Yes
+52.0,Male,Asymptomatic,130.0,225.0,Normal_FBS,Normal,120.0,Yes,2.0,Flat,,,Hungarian,Yes
+54.0,Male,Asymptomatic,125.0,216.0,Normal_FBS,Normal,140.0,No,0.0,,,,Hungarian,Yes
+54.0,Male,Asymptomatic,125.0,224.0,Normal_FBS,Normal,122.0,No,2.0,Flat,,,Hungarian,Yes
+55.0,Male,Asymptomatic,140.0,201.0,Normal_FBS,Normal,130.0,Yes,3.0,Flat,,,Hungarian,Yes
+57.0,Male,Atypical_Angina,140.0,265.0,Normal_FBS,ST_T_Abnormality,145.0,Yes,1.0,Flat,,,Hungarian,Yes
+58.0,Male,Non_Anginal,130.0,213.0,Normal_FBS,ST_T_Abnormality,140.0,No,0.0,,,6.0,Hungarian,Yes
+59.0,Female,Asymptomatic,130.0,338.0,High_FBS,ST_T_Abnormality,130.0,Yes,1.5,Flat,,,Hungarian,Yes
+60.0,Male,Asymptomatic,100.0,248.0,Normal_FBS,Normal,125.0,No,1.0,Flat,,,Hungarian,Yes
+63.0,Male,Asymptomatic,150.0,223.0,Normal_FBS,Normal,115.0,No,0.0,,,,Hungarian,Yes
+65.0,Male,Asymptomatic,140.0,306.0,High_FBS,Normal,87.0,Yes,1.5,Flat,,,Hungarian,Yes
+32.0,Male,Asymptomatic,118.0,529.0,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,Yes
+38.0,Male,Asymptomatic,110.0,,Normal_FBS,Normal,150.0,Yes,1.0,Flat,,,Hungarian,Yes
+39.0,Male,Asymptomatic,110.0,280.0,Normal_FBS,Normal,150.0,No,0.0,,,6.0,Hungarian,Yes
+40.0,Female,Asymptomatic,150.0,392.0,Normal_FBS,Normal,130.0,No,2.0,Flat,,6.0,Hungarian,Yes
+43.0,Male,Typical_Angina,120.0,291.0,Normal_FBS,ST_T_Abnormality,155.0,No,0.0,,,,Hungarian,Yes
+45.0,Male,Asymptomatic,130.0,219.0,Normal_FBS,ST_T_Abnormality,130.0,Yes,1.0,Flat,,,Hungarian,Yes
+46.0,Male,Asymptomatic,120.0,231.0,Normal_FBS,Normal,115.0,Yes,0.0,,,,Hungarian,Yes
+46.0,Male,Asymptomatic,130.0,222.0,Normal_FBS,Normal,112.0,No,0.0,,,,Hungarian,Yes
+48.0,Male,Asymptomatic,122.0,275.0,High_FBS,ST_T_Abnormality,150.0,Yes,2.0,Downsloping,,,Hungarian,Yes
+48.0,Male,Asymptomatic,160.0,193.0,Normal_FBS,Normal,102.0,Yes,3.0,Flat,,,Hungarian,Yes
+48.0,Male,Asymptomatic,160.0,329.0,Normal_FBS,Normal,92.0,Yes,1.5,Flat,,,Hungarian,Yes
+48.0,Male,Asymptomatic,160.0,355.0,Normal_FBS,Normal,99.0,Yes,2.0,Flat,,,Hungarian,Yes
+50.0,Male,Asymptomatic,130.0,233.0,Normal_FBS,Normal,121.0,Yes,2.0,Flat,,7.0,Hungarian,Yes
+52.0,Male,Asymptomatic,120.0,182.0,Normal_FBS,Normal,150.0,No,0.0,,,,Hungarian,Yes
+52.0,Male,Asymptomatic,170.0,,Normal_FBS,Normal,126.0,Yes,1.5,Flat,,,Hungarian,Yes
+53.0,Male,Asymptomatic,120.0,246.0,Normal_FBS,Normal,116.0,Yes,0.0,,,,Hungarian,Yes
+54.0,Male,Non_Anginal,120.0,237.0,Normal_FBS,Normal,150.0,Yes,1.5,,,7.0,Hungarian,Yes
+54.0,Male,Asymptomatic,130.0,242.0,Normal_FBS,Normal,91.0,Yes,1.0,Flat,,,Hungarian,Yes
+54.0,Male,Asymptomatic,130.0,603.0,High_FBS,Normal,125.0,Yes,1.0,Flat,,,Hungarian,Yes
+54.0,Male,Asymptomatic,140.0,,Normal_FBS,Normal,118.0,Yes,0.0,,,,Hungarian,Yes
+54.0,Male,Asymptomatic,200.0,198.0,Normal_FBS,Normal,142.0,Yes,2.0,Flat,,,Hungarian,Yes
+55.0,Male,Asymptomatic,140.0,268.0,Normal_FBS,Normal,128.0,Yes,1.5,Flat,,,Hungarian,Yes
+56.0,Male,Asymptomatic,150.0,213.0,High_FBS,Normal,125.0,Yes,1.0,Flat,,,Hungarian,Yes
+57.0,Male,Asymptomatic,150.0,255.0,Normal_FBS,Normal,92.0,Yes,3.0,Flat,,,Hungarian,Yes
+58.0,Male,Non_Anginal,160.0,211.0,High_FBS,ST_T_Abnormality,92.0,No,0.0,,,,Hungarian,Yes
+58.0,Male,Asymptomatic,130.0,263.0,Normal_FBS,Normal,140.0,Yes,2.0,Flat,,,Hungarian,Yes
+41.0,Male,Asymptomatic,130.0,172.0,Normal_FBS,ST_T_Abnormality,130.0,No,2.0,Flat,,,Hungarian,Yes
+43.0,Male,Asymptomatic,120.0,175.0,Normal_FBS,Normal,120.0,Yes,1.0,Flat,,7.0,Hungarian,Yes
+44.0,Male,Atypical_Angina,150.0,288.0,Normal_FBS,Normal,150.0,Yes,3.0,Flat,,,Hungarian,Yes
+44.0,Male,Asymptomatic,130.0,290.0,Normal_FBS,Normal,100.0,Yes,2.0,Flat,,,Hungarian,Yes
+46.0,Male,Typical_Angina,140.0,272.0,High_FBS,Normal,175.0,No,2.0,Flat,,,Hungarian,Yes
+47.0,Female,Non_Anginal,135.0,248.0,High_FBS,Normal,170.0,No,0.0,,,,Hungarian,Yes
+48.0,Female,Asymptomatic,138.0,214.0,Normal_FBS,Normal,108.0,Yes,1.5,Flat,,,Hungarian,Yes
+49.0,Male,Asymptomatic,130.0,341.0,Normal_FBS,Normal,120.0,Yes,1.0,Flat,,,Hungarian,Yes
+49.0,Male,Asymptomatic,140.0,234.0,Normal_FBS,Normal,140.0,Yes,1.0,Flat,,,Hungarian,Yes
+51.0,Male,Non_Anginal,135.0,160.0,Normal_FBS,Normal,150.0,No,2.0,Flat,,,Hungarian,Yes
+52.0,Male,Asymptomatic,112.0,342.0,Normal_FBS,ST_T_Abnormality,96.0,Yes,1.0,Flat,,,Hungarian,Yes
+52.0,Male,Asymptomatic,130.0,298.0,Normal_FBS,Normal,110.0,Yes,1.0,Flat,,,Hungarian,Yes
+52.0,Male,Asymptomatic,140.0,404.0,Normal_FBS,Normal,124.0,Yes,2.0,Flat,,,Hungarian,Yes
+52.0,Male,Asymptomatic,160.0,246.0,Normal_FBS,ST_T_Abnormality,82.0,Yes,4.0,Flat,,,Hungarian,Yes
+53.0,Male,Non_Anginal,145.0,518.0,Normal_FBS,Normal,130.0,No,0.0,,,,Hungarian,Yes
+53.0,Male,Asymptomatic,180.0,285.0,Normal_FBS,ST_T_Abnormality,120.0,Yes,1.5,Flat,,,Hungarian,Yes
+54.0,Male,Asymptomatic,140.0,216.0,Normal_FBS,Normal,105.0,No,1.5,Flat,,,Hungarian,Yes
+55.0,Male,Typical_Angina,140.0,295.0,Normal_FBS,,136.0,No,0.0,,,,Hungarian,Yes
+55.0,Male,Atypical_Angina,160.0,292.0,High_FBS,Normal,143.0,Yes,2.0,Flat,,,Hungarian,Yes
+55.0,Male,Asymptomatic,145.0,248.0,Normal_FBS,Normal,96.0,Yes,2.0,Flat,,,Hungarian,Yes
+56.0,Female,Atypical_Angina,120.0,279.0,Normal_FBS,Normal,150.0,No,1.0,Flat,,,Hungarian,Yes
+56.0,Male,Asymptomatic,150.0,230.0,Normal_FBS,ST_T_Abnormality,124.0,Yes,1.5,Flat,,,Hungarian,Yes
+56.0,Male,Asymptomatic,170.0,388.0,Normal_FBS,ST_T_Abnormality,122.0,Yes,2.0,Flat,,,Hungarian,Yes
+58.0,Male,Atypical_Angina,136.0,164.0,Normal_FBS,ST_T_Abnormality,99.0,Yes,2.0,Flat,,,Hungarian,Yes
+59.0,Male,Asymptomatic,130.0,,Normal_FBS,Normal,125.0,No,0.0,,,,Hungarian,Yes
+59.0,Male,Asymptomatic,140.0,264.0,High_FBS,LV_Hypertrophy,119.0,Yes,0.0,,,,Hungarian,Yes
+65.0,Male,Asymptomatic,170.0,263.0,High_FBS,Normal,112.0,Yes,2.0,Flat,,,Hungarian,Yes
+66.0,Male,Asymptomatic,140.0,,Normal_FBS,Normal,94.0,Yes,1.0,Flat,,,Hungarian,Yes
+41.0,Male,Asymptomatic,120.0,336.0,Normal_FBS,Normal,118.0,Yes,3.0,Flat,,,Hungarian,Yes
+43.0,Male,Asymptomatic,140.0,288.0,Normal_FBS,Normal,135.0,Yes,2.0,Flat,,,Hungarian,Yes
+44.0,Male,Asymptomatic,135.0,491.0,Normal_FBS,Normal,135.0,No,0.0,,,,Hungarian,Yes
+47.0,Female,Asymptomatic,120.0,205.0,Normal_FBS,Normal,98.0,Yes,2.0,Flat,,6.0,Hungarian,Yes
+47.0,Male,Asymptomatic,160.0,291.0,Normal_FBS,ST_T_Abnormality,158.0,Yes,3.0,Flat,,,Hungarian,Yes
+49.0,Male,Asymptomatic,128.0,212.0,Normal_FBS,Normal,96.0,Yes,0.0,,,,Hungarian,Yes
+49.0,Male,Asymptomatic,150.0,222.0,Normal_FBS,Normal,122.0,No,2.0,Flat,,,Hungarian,Yes
+50.0,Male,Asymptomatic,140.0,231.0,Normal_FBS,ST_T_Abnormality,140.0,Yes,5.0,Flat,,,Hungarian,Yes
+50.0,Male,Asymptomatic,140.0,341.0,Normal_FBS,ST_T_Abnormality,125.0,Yes,2.5,Flat,,,Hungarian,Yes
+52.0,Male,Asymptomatic,140.0,266.0,Normal_FBS,Normal,134.0,Yes,2.0,Flat,,,Hungarian,Yes
+52.0,Male,Asymptomatic,160.0,331.0,Normal_FBS,Normal,94.0,Yes,2.5,,,,Hungarian,Yes
+54.0,Female,Non_Anginal,130.0,294.0,Normal_FBS,ST_T_Abnormality,100.0,Yes,0.0,Flat,,,Hungarian,Yes
+56.0,Male,Asymptomatic,155.0,342.0,High_FBS,Normal,150.0,Yes,3.0,Flat,,,Hungarian,Yes
+58.0,Female,Atypical_Angina,180.0,393.0,Normal_FBS,Normal,110.0,Yes,1.0,Flat,,7.0,Hungarian,Yes
+65.0,Male,Asymptomatic,130.0,275.0,Normal_FBS,ST_T_Abnormality,115.0,Yes,1.0,Flat,,,Hungarian,Yes
+32.0,Male,Typical_Angina,95.0,0.0,,Normal,127.0,No,0.7,Upsloping,,,Switzerland,Yes
+34.0,Male,Asymptomatic,115.0,0.0,,,154.0,No,0.2,Upsloping,,,Switzerland,Yes
+35.0,Male,Asymptomatic,,0.0,,Normal,130.0,Yes,,,,7.0,Switzerland,Yes
+36.0,Male,Asymptomatic,110.0,0.0,,Normal,125.0,Yes,1.0,Flat,,6.0,Switzerland,Yes
+38.0,Female,Asymptomatic,105.0,0.0,,Normal,166.0,No,2.8,Upsloping,,,Switzerland,Yes
+38.0,Female,Asymptomatic,110.0,0.0,Normal_FBS,Normal,156.0,No,0.0,Flat,,3.0,Switzerland,Yes
+38.0,Male,Non_Anginal,100.0,0.0,,Normal,179.0,No,-1.1,Upsloping,,,Switzerland,No
+38.0,Male,Non_Anginal,115.0,0.0,Normal_FBS,Normal,128.0,Yes,0.0,Flat,,7.0,Switzerland,Yes
+38.0,Male,Asymptomatic,135.0,0.0,,Normal,150.0,No,0.0,,,3.0,Switzerland,Yes
+38.0,Male,Asymptomatic,150.0,0.0,,Normal,120.0,Yes,,,,3.0,Switzerland,Yes
+40.0,Male,Asymptomatic,95.0,0.0,,ST_T_Abnormality,144.0,No,0.0,Upsloping,,,Switzerland,Yes
+41.0,Male,Asymptomatic,125.0,0.0,,Normal,176.0,No,1.6,Upsloping,,,Switzerland,Yes
+42.0,Male,Asymptomatic,105.0,0.0,,Normal,128.0,Yes,-1.5,Downsloping,,,Switzerland,Yes
+42.0,Male,Asymptomatic,145.0,0.0,Normal_FBS,Normal,99.0,Yes,0.0,Flat,,,Switzerland,Yes
+43.0,Male,Asymptomatic,100.0,0.0,,Normal,122.0,No,1.5,Downsloping,,,Switzerland,Yes
+43.0,Male,Asymptomatic,115.0,0.0,Normal_FBS,Normal,145.0,Yes,2.0,Flat,,7.0,Switzerland,Yes
+43.0,Male,Asymptomatic,140.0,0.0,Normal_FBS,ST_T_Abnormality,140.0,Yes,0.5,Upsloping,,7.0,Switzerland,Yes
+45.0,Male,Non_Anginal,110.0,0.0,,Normal,138.0,No,-0.1,Upsloping,,,Switzerland,No
+46.0,Male,Asymptomatic,100.0,0.0,,ST_T_Abnormality,133.0,No,-2.6,Flat,,,Switzerland,Yes
+46.0,Male,Asymptomatic,115.0,0.0,Normal_FBS,Normal,113.0,Yes,1.5,Flat,,7.0,Switzerland,Yes
+47.0,Male,Non_Anginal,110.0,0.0,,Normal,120.0,Yes,0.0,,,3.0,Switzerland,Yes
+47.0,Male,Non_Anginal,155.0,0.0,Normal_FBS,Normal,118.0,Yes,1.0,Flat,,3.0,Switzerland,Yes
+47.0,Male,Asymptomatic,110.0,0.0,,ST_T_Abnormality,149.0,No,2.1,Upsloping,,,Switzerland,Yes
+47.0,Male,Asymptomatic,160.0,0.0,Normal_FBS,Normal,124.0,Yes,0.0,Flat,,7.0,Switzerland,Yes
+48.0,Male,Asymptomatic,115.0,0.0,,Normal,128.0,No,0.0,Flat,,6.0,Switzerland,Yes
+50.0,Female,Asymptomatic,160.0,0.0,,Normal,110.0,No,0.0,,,3.0,Switzerland,Yes
+50.0,Male,Asymptomatic,115.0,0.0,Normal_FBS,Normal,120.0,Yes,0.5,Flat,,6.0,Switzerland,Yes
+50.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,ST_T_Abnormality,156.0,Yes,0.0,Upsloping,,6.0,Switzerland,Yes
+50.0,Male,Asymptomatic,145.0,0.0,,Normal,139.0,Yes,0.7,Flat,,,Switzerland,Yes
+51.0,Female,Asymptomatic,120.0,0.0,,Normal,127.0,Yes,1.5,Upsloping,,,Switzerland,Yes
+51.0,Male,Asymptomatic,110.0,0.0,,Normal,92.0,No,0.0,Flat,,,Switzerland,Yes
+51.0,Male,Asymptomatic,120.0,0.0,High_FBS,Normal,104.0,No,0.0,Flat,,3.0,Switzerland,Yes
+51.0,Male,Asymptomatic,130.0,0.0,,Normal,170.0,No,-0.7,Upsloping,,,Switzerland,Yes
+51.0,Male,Asymptomatic,130.0,0.0,,ST_T_Abnormality,163.0,No,0.0,,,7.0,Switzerland,Yes
+51.0,Male,Asymptomatic,140.0,0.0,Normal_FBS,Normal,60.0,No,0.0,Flat,,3.0,Switzerland,Yes
+51.0,Male,Asymptomatic,95.0,0.0,,Normal,126.0,No,2.2,Flat,,,Switzerland,Yes
+52.0,Male,Asymptomatic,130.0,0.0,,Normal,120.0,No,0.0,Flat,,7.0,Switzerland,Yes
+52.0,Male,Asymptomatic,135.0,0.0,,Normal,128.0,Yes,2.0,Flat,,7.0,Switzerland,Yes
+52.0,Male,Asymptomatic,165.0,0.0,,Normal,122.0,Yes,1.0,Upsloping,,7.0,Switzerland,Yes
+52.0,Male,Asymptomatic,95.0,0.0,,Normal,82.0,Yes,,,,,Switzerland,Yes
+53.0,Male,Atypical_Angina,120.0,0.0,Normal_FBS,Normal,95.0,No,0.0,Flat,,3.0,Switzerland,Yes
+53.0,Male,Atypical_Angina,130.0,0.0,,ST_T_Abnormality,120.0,No,0.7,Downsloping,,,Switzerland,No
+53.0,Male,Non_Anginal,105.0,0.0,Normal_FBS,Normal,115.0,No,0.0,Flat,,7.0,Switzerland,Yes
+53.0,Male,Non_Anginal,160.0,0.0,,LV_Hypertrophy,122.0,Yes,0.0,,,7.0,Switzerland,Yes
+53.0,Male,Asymptomatic,120.0,0.0,,Normal,120.0,No,0.0,Flat,,7.0,Switzerland,Yes
+53.0,Male,Asymptomatic,125.0,0.0,,Normal,120.0,No,1.5,Upsloping,,,Switzerland,Yes
+53.0,Male,Asymptomatic,130.0,0.0,Normal_FBS,LV_Hypertrophy,135.0,Yes,1.0,Flat,,7.0,Switzerland,Yes
+53.0,Male,Asymptomatic,80.0,0.0,,Normal,141.0,Yes,2.0,Downsloping,,,Switzerland,No
+54.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,Normal,155.0,No,0.0,Flat,,7.0,Switzerland,Yes
+54.0,Male,Asymptomatic,130.0,0.0,,Normal,110.0,Yes,3.0,Flat,,7.0,Switzerland,Yes
+54.0,Male,Asymptomatic,180.0,0.0,,Normal,150.0,No,1.5,Flat,,7.0,Switzerland,Yes
+55.0,Male,Atypical_Angina,140.0,0.0,,ST_T_Abnormality,150.0,No,0.2,Upsloping,,,Switzerland,No
+55.0,Male,Asymptomatic,115.0,0.0,,Normal,155.0,No,0.1,Flat,,,Switzerland,Yes
+55.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,ST_T_Abnormality,92.0,No,0.3,Upsloping,,7.0,Switzerland,Yes
+55.0,Male,Asymptomatic,140.0,0.0,Normal_FBS,Normal,83.0,No,0.0,Flat,,7.0,Switzerland,Yes
+56.0,Male,Non_Anginal,120.0,0.0,Normal_FBS,Normal,97.0,No,0.0,Flat,,7.0,Switzerland,No
+56.0,Male,Non_Anginal,125.0,0.0,,Normal,98.0,No,-2.0,Flat,,7.0,Switzerland,Yes
+56.0,Male,Non_Anginal,155.0,0.0,Normal_FBS,ST_T_Abnormality,99.0,No,0.0,Flat,,3.0,Switzerland,Yes
+56.0,Male,Asymptomatic,115.0,0.0,,ST_T_Abnormality,82.0,No,-1.0,Upsloping,,,Switzerland,Yes
+56.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,ST_T_Abnormality,100.0,Yes,-1.0,Downsloping,,7.0,Switzerland,Yes
+56.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,ST_T_Abnormality,148.0,No,0.0,Flat,,,Switzerland,Yes
+56.0,Male,Asymptomatic,125.0,0.0,High_FBS,Normal,103.0,Yes,1.0,Flat,,7.0,Switzerland,Yes
+56.0,Male,Asymptomatic,140.0,0.0,,Normal,121.0,Yes,1.8,Upsloping,,,Switzerland,Yes
+57.0,Male,Non_Anginal,105.0,0.0,,Normal,148.0,No,0.3,Flat,,,Switzerland,Yes
+57.0,Male,Asymptomatic,110.0,0.0,,ST_T_Abnormality,131.0,Yes,1.4,Upsloping,1.0,,Switzerland,Yes
+57.0,Male,Asymptomatic,140.0,0.0,Normal_FBS,Normal,120.0,Yes,2.0,Flat,,6.0,Switzerland,Yes
+57.0,Male,Asymptomatic,140.0,0.0,,Normal,100.0,Yes,0.0,,,6.0,Switzerland,Yes
+57.0,Male,Asymptomatic,160.0,0.0,,Normal,98.0,Yes,2.0,Flat,,7.0,Switzerland,Yes
+57.0,Male,Asymptomatic,95.0,0.0,,Normal,182.0,No,0.7,Downsloping,,,Switzerland,Yes
+58.0,Male,Asymptomatic,115.0,0.0,,Normal,138.0,No,0.5,Upsloping,,,Switzerland,Yes
+58.0,Male,Asymptomatic,130.0,0.0,Normal_FBS,ST_T_Abnormality,100.0,Yes,1.0,Flat,,6.0,Switzerland,Yes
+58.0,Male,Asymptomatic,170.0,0.0,,ST_T_Abnormality,105.0,Yes,0.0,,,3.0,Switzerland,Yes
+59.0,Male,Non_Anginal,125.0,0.0,,Normal,175.0,No,2.6,Flat,,,Switzerland,Yes
+59.0,Male,Asymptomatic,110.0,0.0,,Normal,94.0,No,0.0,,,6.0,Switzerland,Yes
+59.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,Normal,115.0,No,0.0,Flat,,3.0,Switzerland,Yes
+59.0,Male,Asymptomatic,125.0,0.0,,Normal,119.0,Yes,0.9,Upsloping,,,Switzerland,Yes
+59.0,Male,Asymptomatic,135.0,0.0,Normal_FBS,Normal,115.0,Yes,1.0,Flat,,7.0,Switzerland,Yes
+60.0,Male,Non_Anginal,115.0,0.0,,Normal,143.0,No,2.4,Upsloping,,,Switzerland,Yes
+60.0,Male,Asymptomatic,125.0,0.0,,Normal,110.0,No,0.1,Upsloping,2.0,,Switzerland,Yes
+60.0,Male,Asymptomatic,130.0,0.0,,ST_T_Abnormality,130.0,Yes,1.1,Downsloping,1.0,,Switzerland,Yes
+60.0,Male,Asymptomatic,135.0,0.0,Normal_FBS,Normal,63.0,Yes,0.5,Upsloping,,7.0,Switzerland,Yes
+60.0,Male,Asymptomatic,160.0,0.0,Normal_FBS,ST_T_Abnormality,99.0,Yes,0.5,Flat,,7.0,Switzerland,Yes
+60.0,Male,Asymptomatic,160.0,0.0,,Normal,149.0,No,0.4,Flat,,,Switzerland,Yes
+61.0,Male,Non_Anginal,200.0,0.0,,ST_T_Abnormality,70.0,No,0.0,,,3.0,Switzerland,Yes
+61.0,Male,Asymptomatic,105.0,0.0,,Normal,110.0,Yes,1.5,Upsloping,,,Switzerland,Yes
+61.0,Male,Asymptomatic,110.0,0.0,,Normal,113.0,No,1.4,Flat,,,Switzerland,Yes
+61.0,Male,Asymptomatic,125.0,0.0,Normal_FBS,Normal,105.0,Yes,0.0,Downsloping,,7.0,Switzerland,Yes
+61.0,Male,Asymptomatic,130.0,0.0,Normal_FBS,LV_Hypertrophy,115.0,No,0.0,Flat,,7.0,Switzerland,Yes
+61.0,Male,Asymptomatic,130.0,0.0,,Normal,77.0,No,2.5,Flat,,,Switzerland,Yes
+61.0,Male,Asymptomatic,150.0,0.0,Normal_FBS,Normal,105.0,Yes,0.0,Flat,,7.0,Switzerland,Yes
+61.0,Male,Asymptomatic,150.0,0.0,Normal_FBS,Normal,117.0,Yes,2.0,Flat,,7.0,Switzerland,Yes
+61.0,Male,Asymptomatic,160.0,0.0,High_FBS,ST_T_Abnormality,145.0,No,1.0,Flat,,7.0,Switzerland,Yes
+62.0,Female,Typical_Angina,140.0,0.0,,Normal,143.0,No,0.0,,,3.0,Switzerland,Yes
+62.0,Female,Asymptomatic,120.0,0.0,,ST_T_Abnormality,123.0,Yes,1.7,Downsloping,,,Switzerland,Yes
+62.0,Male,Typical_Angina,120.0,0.0,,LV_Hypertrophy,134.0,No,-0.8,Flat,2.0,,Switzerland,Yes
+62.0,Male,Non_Anginal,160.0,0.0,Normal_FBS,Normal,72.0,Yes,0.0,Flat,,3.0,Switzerland,Yes
+62.0,Male,Asymptomatic,115.0,0.0,,Normal,128.0,Yes,2.5,Downsloping,,,Switzerland,Yes
+62.0,Male,Asymptomatic,115.0,0.0,,Normal,72.0,Yes,-0.5,Flat,,3.0,Switzerland,Yes
+62.0,Male,Asymptomatic,150.0,0.0,,ST_T_Abnormality,78.0,No,2.0,Flat,,7.0,Switzerland,Yes
+63.0,Male,Asymptomatic,100.0,0.0,,Normal,109.0,No,-0.9,Flat,,,Switzerland,Yes
+63.0,Male,Asymptomatic,140.0,0.0,,LV_Hypertrophy,149.0,No,2.0,Upsloping,,,Switzerland,Yes
+63.0,Male,Asymptomatic,150.0,0.0,Normal_FBS,Normal,86.0,Yes,2.0,Flat,,,Switzerland,Yes
+63.0,Male,Asymptomatic,150.0,0.0,,ST_T_Abnormality,154.0,No,3.7,Upsloping,,,Switzerland,Yes
+63.0,Male,Asymptomatic,185.0,0.0,Normal_FBS,Normal,98.0,Yes,0.0,Upsloping,,7.0,Switzerland,Yes
+64.0,Female,Asymptomatic,200.0,0.0,Normal_FBS,Normal,140.0,Yes,1.0,Flat,,3.0,Switzerland,Yes
+64.0,Female,Asymptomatic,95.0,0.0,,Normal,145.0,No,1.1,Downsloping,,,Switzerland,Yes
+64.0,Male,Asymptomatic,110.0,0.0,,Normal,114.0,Yes,1.3,Downsloping,,,Switzerland,Yes
+65.0,Male,Asymptomatic,115.0,0.0,Normal_FBS,Normal,93.0,Yes,0.0,Flat,,7.0,Switzerland,Yes
+65.0,Male,Asymptomatic,145.0,0.0,,ST_T_Abnormality,67.0,No,,,,6.0,Switzerland,Yes
+65.0,Male,Asymptomatic,155.0,0.0,,Normal,154.0,No,1.0,Upsloping,,,Switzerland,No
+65.0,Male,Asymptomatic,160.0,0.0,High_FBS,ST_T_Abnormality,122.0,No,,,,7.0,Switzerland,Yes
+66.0,Female,Asymptomatic,155.0,0.0,,Normal,90.0,No,0.0,,,7.0,Switzerland,Yes
+66.0,Male,Asymptomatic,150.0,0.0,Normal_FBS,Normal,108.0,Yes,2.0,Flat,,7.0,Switzerland,Yes
+67.0,Male,Typical_Angina,145.0,0.0,Normal_FBS,LV_Hypertrophy,125.0,No,0.0,Flat,,3.0,Switzerland,Yes
+68.0,Male,Asymptomatic,135.0,0.0,Normal_FBS,ST_T_Abnormality,120.0,Yes,0.0,Upsloping,,7.0,Switzerland,Yes
+68.0,Male,Asymptomatic,145.0,0.0,,Normal,136.0,No,1.8,Upsloping,,,Switzerland,Yes
+69.0,Male,Asymptomatic,135.0,0.0,Normal_FBS,Normal,130.0,No,0.0,Flat,,6.0,Switzerland,Yes
+69.0,Male,Asymptomatic,,0.0,Normal_FBS,ST_T_Abnormality,,,,,,7.0,Switzerland,Yes
+70.0,Male,Asymptomatic,115.0,0.0,Normal_FBS,ST_T_Abnormality,92.0,Yes,0.0,Flat,,7.0,Switzerland,Yes
+70.0,Male,Asymptomatic,140.0,0.0,High_FBS,Normal,157.0,Yes,2.0,Flat,,7.0,Switzerland,Yes
+72.0,Male,Non_Anginal,160.0,0.0,,LV_Hypertrophy,114.0,No,1.6,Flat,2.0,,Switzerland,No
+73.0,Female,Non_Anginal,160.0,0.0,Normal_FBS,ST_T_Abnormality,121.0,No,0.0,Upsloping,,3.0,Switzerland,Yes
+74.0,Male,Atypical_Angina,145.0,0.0,,ST_T_Abnormality,123.0,No,1.3,Upsloping,,,Switzerland,Yes
+63.0,Male,Asymptomatic,140.0,260.0,Normal_FBS,ST_T_Abnormality,112.0,Yes,3.0,Flat,,,VA Long Beach,Yes
+44.0,Male,Asymptomatic,130.0,209.0,Normal_FBS,ST_T_Abnormality,127.0,No,0.0,,,,VA Long Beach,No
+60.0,Male,Asymptomatic,132.0,218.0,Normal_FBS,ST_T_Abnormality,140.0,Yes,1.5,Downsloping,,,VA Long Beach,Yes
+55.0,Male,Asymptomatic,142.0,228.0,Normal_FBS,ST_T_Abnormality,149.0,Yes,2.5,Upsloping,,,VA Long Beach,Yes
+66.0,Male,Non_Anginal,110.0,213.0,High_FBS,LV_Hypertrophy,99.0,Yes,1.3,Flat,,,VA Long Beach,No
+66.0,Male,Non_Anginal,120.0,0.0,Normal_FBS,ST_T_Abnormality,120.0,No,-0.5,Upsloping,,,VA Long Beach,No
+65.0,Male,Asymptomatic,150.0,236.0,High_FBS,ST_T_Abnormality,105.0,Yes,0.0,,,,VA Long Beach,Yes
+60.0,Male,Non_Anginal,180.0,0.0,Normal_FBS,ST_T_Abnormality,140.0,Yes,1.5,Flat,,,VA Long Beach,No
+60.0,Male,Non_Anginal,120.0,0.0,,Normal,141.0,Yes,2.0,Upsloping,,,VA Long Beach,Yes
+60.0,Male,Atypical_Angina,160.0,267.0,High_FBS,ST_T_Abnormality,157.0,No,0.5,Flat,,,VA Long Beach,Yes
+56.0,Male,Atypical_Angina,126.0,166.0,Normal_FBS,ST_T_Abnormality,140.0,No,0.0,,,,VA Long Beach,No
+59.0,Male,Asymptomatic,140.0,0.0,Normal_FBS,ST_T_Abnormality,117.0,Yes,1.0,Flat,,,VA Long Beach,Yes
+62.0,Male,Asymptomatic,110.0,0.0,Normal_FBS,Normal,120.0,Yes,0.5,Flat,,3.0,VA Long Beach,Yes
+63.0,Male,Non_Anginal,,0.0,Normal_FBS,LV_Hypertrophy,,,,,,,VA Long Beach,Yes
+57.0,Male,Asymptomatic,128.0,0.0,High_FBS,ST_T_Abnormality,148.0,Yes,1.0,Flat,,,VA Long Beach,Yes
+62.0,Male,Asymptomatic,120.0,220.0,Normal_FBS,ST_T_Abnormality,86.0,No,0.0,,,,VA Long Beach,No
+63.0,Male,Asymptomatic,170.0,177.0,Normal_FBS,Normal,84.0,Yes,2.5,Downsloping,,,VA Long Beach,Yes
+46.0,Male,Asymptomatic,110.0,236.0,Normal_FBS,Normal,125.0,Yes,2.0,Flat,,,VA Long Beach,Yes
+63.0,Male,Asymptomatic,126.0,0.0,Normal_FBS,ST_T_Abnormality,120.0,No,1.5,Downsloping,,,VA Long Beach,No
+60.0,Male,Asymptomatic,152.0,0.0,Normal_FBS,ST_T_Abnormality,118.0,Yes,0.0,,,7.0,VA Long Beach,No
+58.0,Male,Asymptomatic,116.0,0.0,Normal_FBS,Normal,124.0,No,1.0,Upsloping,,,VA Long Beach,Yes
+64.0,Male,Asymptomatic,120.0,0.0,High_FBS,ST_T_Abnormality,106.0,No,2.0,Flat,,,VA Long Beach,Yes
+63.0,Male,Non_Anginal,130.0,0.0,Normal_FBS,ST_T_Abnormality,111.0,Yes,0.0,,,,VA Long Beach,Yes
+74.0,Male,Non_Anginal,,0.0,Normal_FBS,Normal,,,,,,,VA Long Beach,No
+52.0,Male,Non_Anginal,128.0,0.0,Normal_FBS,ST_T_Abnormality,180.0,No,3.0,Upsloping,,,VA Long Beach,Yes
+69.0,Male,Asymptomatic,130.0,0.0,High_FBS,ST_T_Abnormality,129.0,No,1.0,Flat,,6.0,VA Long Beach,Yes
+51.0,Male,Asymptomatic,,0.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+60.0,Male,Asymptomatic,130.0,186.0,High_FBS,ST_T_Abnormality,140.0,Yes,0.5,Flat,,,VA Long Beach,Yes
+56.0,Male,Asymptomatic,120.0,100.0,Normal_FBS,Normal,120.0,Yes,1.5,Flat,0.0,7.0,VA Long Beach,Yes
+55.0,Male,Non_Anginal,,228.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+54.0,Male,Asymptomatic,,0.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+77.0,Male,Asymptomatic,124.0,171.0,Normal_FBS,ST_T_Abnormality,110.0,Yes,2.0,Upsloping,,,VA Long Beach,Yes
+63.0,Male,Asymptomatic,160.0,230.0,High_FBS,Normal,105.0,Yes,1.0,Flat,,,VA Long Beach,Yes
+55.0,Male,Non_Anginal,0.0,0.0,Normal_FBS,Normal,155.0,No,1.5,Flat,,,VA Long Beach,Yes
+52.0,Male,Non_Anginal,122.0,0.0,Normal_FBS,Normal,110.0,Yes,2.0,Downsloping,,,VA Long Beach,Yes
+64.0,Male,Asymptomatic,144.0,0.0,Normal_FBS,ST_T_Abnormality,122.0,Yes,1.0,Flat,,,VA Long Beach,Yes
+60.0,Male,Asymptomatic,,281.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+60.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,Normal,133.0,Yes,2.0,Upsloping,,7.0,VA Long Beach,No
+58.0,Male,Asymptomatic,,203.0,High_FBS,Normal,,,,,,,VA Long Beach,Yes
+59.0,Male,Asymptomatic,154.0,0.0,Normal_FBS,ST_T_Abnormality,131.0,Yes,1.5,,0.0,,VA Long Beach,No
+61.0,Male,Non_Anginal,120.0,0.0,Normal_FBS,Normal,80.0,Yes,0.0,Flat,,,VA Long Beach,Yes
+40.0,Male,Asymptomatic,125.0,0.0,High_FBS,Normal,165.0,No,0.0,,,7.0,VA Long Beach,Yes
+61.0,Male,Asymptomatic,,0.0,High_FBS,ST_T_Abnormality,86.0,No,1.5,Flat,,7.0,VA Long Beach,Yes
+41.0,Male,Asymptomatic,104.0,0.0,Normal_FBS,ST_T_Abnormality,111.0,No,0.0,,,,VA Long Beach,No
+57.0,Male,Asymptomatic,,277.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+63.0,Male,Asymptomatic,136.0,0.0,Normal_FBS,Normal,84.0,Yes,0.0,,,7.0,VA Long Beach,Yes
+59.0,Male,Asymptomatic,122.0,233.0,Normal_FBS,Normal,117.0,Yes,1.3,Downsloping,,,VA Long Beach,Yes
+51.0,Male,Asymptomatic,128.0,0.0,Normal_FBS,Normal,107.0,No,0.0,,,,VA Long Beach,No
+59.0,Male,Non_Anginal,,0.0,Normal_FBS,Normal,128.0,Yes,2.0,Downsloping,,,VA Long Beach,Yes
+42.0,Male,Non_Anginal,134.0,240.0,,Normal,160.0,No,0.0,,,,VA Long Beach,No
+55.0,Male,Non_Anginal,120.0,0.0,Normal_FBS,ST_T_Abnormality,125.0,Yes,2.5,Flat,,7.0,VA Long Beach,Yes
+63.0,Female,Atypical_Angina,,0.0,Normal_FBS,Normal,,,,,,,VA Long Beach,No
+62.0,Male,Asymptomatic,152.0,153.0,Normal_FBS,ST_T_Abnormality,97.0,Yes,1.6,Upsloping,,7.0,VA Long Beach,Yes
+56.0,Male,Atypical_Angina,124.0,224.0,High_FBS,Normal,161.0,No,2.0,Flat,,,VA Long Beach,No
+53.0,Male,Asymptomatic,126.0,0.0,Normal_FBS,Normal,106.0,No,0.0,,,,VA Long Beach,Yes
+68.0,Male,Asymptomatic,138.0,0.0,Normal_FBS,Normal,130.0,Yes,3.0,Flat,,,VA Long Beach,Yes
+53.0,Male,Asymptomatic,154.0,0.0,,ST_T_Abnormality,140.0,Yes,1.5,Flat,,,VA Long Beach,Yes
+60.0,Male,Non_Anginal,,316.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+62.0,Male,Atypical_Angina,,0.0,Normal_FBS,Normal,,,,,,,VA Long Beach,No
+59.0,Male,Asymptomatic,178.0,0.0,High_FBS,LV_Hypertrophy,120.0,Yes,0.0,,,7.0,VA Long Beach,Yes
+51.0,Male,Asymptomatic,,218.0,High_FBS,LV_Hypertrophy,,,,,,,VA Long Beach,No
+61.0,Male,Asymptomatic,110.0,0.0,,Normal,108.0,Yes,2.0,Downsloping,,,VA Long Beach,Yes
+57.0,Male,Asymptomatic,130.0,311.0,,ST_T_Abnormality,148.0,Yes,2.0,Flat,,,VA Long Beach,Yes
+56.0,Male,Non_Anginal,170.0,0.0,Normal_FBS,LV_Hypertrophy,123.0,Yes,2.5,,,,VA Long Beach,Yes
+58.0,Male,Atypical_Angina,126.0,0.0,High_FBS,Normal,110.0,Yes,2.0,Flat,,,VA Long Beach,Yes
+69.0,Male,Non_Anginal,140.0,0.0,,ST_T_Abnormality,118.0,No,2.5,Downsloping,,,VA Long Beach,Yes
+67.0,Male,Typical_Angina,142.0,270.0,High_FBS,Normal,125.0,No,2.5,Upsloping,,,VA Long Beach,Yes
+58.0,Male,Asymptomatic,120.0,0.0,Normal_FBS,LV_Hypertrophy,106.0,Yes,1.5,Downsloping,,7.0,VA Long Beach,Yes
+65.0,Male,Asymptomatic,,0.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+63.0,Male,Atypical_Angina,,217.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+55.0,Male,Atypical_Angina,110.0,214.0,High_FBS,ST_T_Abnormality,180.0,No,,,,,VA Long Beach,No
+57.0,Male,Asymptomatic,140.0,214.0,Normal_FBS,ST_T_Abnormality,144.0,Yes,2.0,Flat,,6.0,VA Long Beach,Yes
+65.0,Male,Typical_Angina,,252.0,Normal_FBS,Normal,,,,,,,VA Long Beach,No
+54.0,Male,Asymptomatic,136.0,220.0,Normal_FBS,Normal,140.0,Yes,3.0,Flat,,,VA Long Beach,Yes
+72.0,Male,Non_Anginal,120.0,214.0,Normal_FBS,Normal,102.0,Yes,1.0,Flat,,,VA Long Beach,Yes
+75.0,Male,Asymptomatic,170.0,203.0,High_FBS,ST_T_Abnormality,108.0,No,0.0,,,7.0,VA Long Beach,Yes
+49.0,Male,Typical_Angina,130.0,0.0,Normal_FBS,ST_T_Abnormality,145.0,No,3.0,Flat,,,VA Long Beach,Yes
+51.0,Male,Non_Anginal,,339.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+60.0,Male,Asymptomatic,142.0,216.0,Normal_FBS,Normal,110.0,Yes,2.5,Flat,,,VA Long Beach,Yes
+64.0,Female,Asymptomatic,142.0,276.0,Normal_FBS,Normal,140.0,Yes,1.0,Flat,,7.0,VA Long Beach,Yes
+58.0,Male,Asymptomatic,132.0,458.0,High_FBS,Normal,69.0,No,1.0,Downsloping,,,VA Long Beach,No
+61.0,Male,Asymptomatic,146.0,241.0,Normal_FBS,Normal,148.0,Yes,3.0,Downsloping,,,VA Long Beach,Yes
+67.0,Male,Asymptomatic,160.0,384.0,High_FBS,ST_T_Abnormality,130.0,Yes,0.0,Flat,,,VA Long Beach,Yes
+62.0,Male,Asymptomatic,135.0,297.0,Normal_FBS,Normal,130.0,Yes,1.0,Flat,,,VA Long Beach,Yes
+65.0,Male,Asymptomatic,136.0,248.0,Normal_FBS,Normal,140.0,Yes,4.0,Downsloping,,,VA Long Beach,Yes
+63.0,Male,Asymptomatic,130.0,308.0,Normal_FBS,Normal,138.0,Yes,2.0,Flat,,,VA Long Beach,Yes
+69.0,Male,Asymptomatic,140.0,208.0,Normal_FBS,ST_T_Abnormality,140.0,Yes,2.0,,,,VA Long Beach,Yes
+51.0,Male,Asymptomatic,,227.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+62.0,Male,Asymptomatic,158.0,210.0,High_FBS,Normal,112.0,Yes,3.0,Downsloping,,,VA Long Beach,Yes
+55.0,Male,Non_Anginal,,245.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+75.0,Male,Asymptomatic,136.0,225.0,Normal_FBS,Normal,112.0,Yes,3.0,Flat,,,VA Long Beach,Yes
+40.0,Male,Non_Anginal,106.0,240.0,Normal_FBS,Normal,80.0,Yes,0.0,,,7.0,VA Long Beach,No
+67.0,Male,Asymptomatic,120.0,0.0,High_FBS,Normal,150.0,No,1.5,Downsloping,,,VA Long Beach,Yes
+58.0,Male,Asymptomatic,110.0,198.0,Normal_FBS,Normal,110.0,No,0.0,,,,VA Long Beach,Yes
+60.0,Male,Asymptomatic,,195.0,Normal_FBS,Normal,,,,,,,VA Long Beach,No
+63.0,Male,Asymptomatic,160.0,267.0,High_FBS,ST_T_Abnormality,88.0,Yes,2.0,,,,VA Long Beach,Yes
+35.0,Male,Non_Anginal,,161.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+62.0,Male,Typical_Angina,112.0,258.0,Normal_FBS,ST_T_Abnormality,150.0,Yes,,,,,VA Long Beach,Yes
+43.0,Male,Asymptomatic,122.0,0.0,Normal_FBS,Normal,120.0,No,0.5,Upsloping,,,VA Long Beach,Yes
+63.0,Male,Non_Anginal,130.0,0.0,High_FBS,ST_T_Abnormality,160.0,No,3.0,Flat,,,VA Long Beach,No
+68.0,Male,Non_Anginal,150.0,195.0,High_FBS,Normal,132.0,No,0.0,,,6.0,VA Long Beach,Yes
+65.0,Male,Asymptomatic,150.0,235.0,Normal_FBS,Normal,120.0,Yes,1.5,Flat,,,VA Long Beach,Yes
+48.0,Male,Non_Anginal,102.0,0.0,,ST_T_Abnormality,110.0,Yes,1.0,Downsloping,,,VA Long Beach,Yes
+63.0,Male,Asymptomatic,96.0,305.0,Normal_FBS,ST_T_Abnormality,121.0,Yes,1.0,Upsloping,,,VA Long Beach,Yes
+64.0,Male,Asymptomatic,130.0,223.0,Normal_FBS,ST_T_Abnormality,128.0,No,0.5,Flat,,,VA Long Beach,No
+61.0,Male,Asymptomatic,120.0,282.0,Normal_FBS,ST_T_Abnormality,135.0,Yes,4.0,Downsloping,,6.0,VA Long Beach,Yes
+50.0,Male,Asymptomatic,144.0,349.0,Normal_FBS,LV_Hypertrophy,120.0,Yes,1.0,Upsloping,,7.0,VA Long Beach,Yes
+59.0,Male,Asymptomatic,124.0,,Normal_FBS,Normal,117.0,Yes,1.0,Flat,,,VA Long Beach,Yes
+55.0,Male,Asymptomatic,150.0,160.0,Normal_FBS,ST_T_Abnormality,150.0,No,0.0,,,,VA Long Beach,No
+45.0,Male,Non_Anginal,,236.0,Normal_FBS,Normal,,,,,,,VA Long Beach,No
+65.0,Male,Asymptomatic,,312.0,Normal_FBS,LV_Hypertrophy,,,,,,,VA Long Beach,Yes
+61.0,Male,Atypical_Angina,,283.0,Normal_FBS,Normal,,,,,,,VA Long Beach,No
+49.0,Male,Non_Anginal,,142.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+72.0,Male,Asymptomatic,,211.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+50.0,Male,Asymptomatic,,218.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+64.0,Male,Asymptomatic,,306.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+55.0,Male,Asymptomatic,116.0,186.0,High_FBS,ST_T_Abnormality,102.0,No,0.0,,,,VA Long Beach,Yes
+63.0,Male,Asymptomatic,110.0,252.0,Normal_FBS,ST_T_Abnormality,140.0,Yes,2.0,Flat,,,VA Long Beach,Yes
+59.0,Male,Asymptomatic,125.0,222.0,Normal_FBS,Normal,135.0,Yes,2.5,Downsloping,,,VA Long Beach,Yes
+56.0,Male,Asymptomatic,,0.0,Normal_FBS,LV_Hypertrophy,,,,,,,VA Long Beach,Yes
+62.0,Male,Non_Anginal,,0.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+74.0,Male,Asymptomatic,150.0,258.0,High_FBS,ST_T_Abnormality,130.0,Yes,4.0,Downsloping,,,VA Long Beach,Yes
+54.0,Male,Asymptomatic,130.0,202.0,High_FBS,Normal,112.0,Yes,2.0,Flat,,,VA Long Beach,Yes
+57.0,Male,Asymptomatic,110.0,197.0,Normal_FBS,LV_Hypertrophy,100.0,No,0.0,,,,VA Long Beach,No
+62.0,Male,Non_Anginal,,204.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+76.0,Male,Non_Anginal,104.0,,Normal_FBS,LV_Hypertrophy,120.0,No,3.5,Downsloping,,,VA Long Beach,Yes
+54.0,Female,Asymptomatic,138.0,274.0,Normal_FBS,Normal,105.0,Yes,1.5,Flat,,,VA Long Beach,Yes
+70.0,Male,Asymptomatic,170.0,192.0,Normal_FBS,ST_T_Abnormality,129.0,Yes,3.0,Downsloping,,,VA Long Beach,Yes
+61.0,Female,Atypical_Angina,140.0,298.0,High_FBS,Normal,120.0,Yes,0.0,,,7.0,VA Long Beach,No
+48.0,Male,Asymptomatic,,272.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+48.0,Male,Non_Anginal,132.0,220.0,High_FBS,ST_T_Abnormality,162.0,No,0.0,,,6.0,VA Long Beach,Yes
+61.0,Male,Typical_Angina,142.0,200.0,High_FBS,ST_T_Abnormality,100.0,No,1.5,Downsloping,,,VA Long Beach,Yes
+66.0,Male,Asymptomatic,112.0,261.0,Normal_FBS,Normal,140.0,No,1.5,Upsloping,,,VA Long Beach,Yes
+68.0,Male,Typical_Angina,,181.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+55.0,Male,Asymptomatic,172.0,260.0,Normal_FBS,Normal,73.0,No,2.0,,,,VA Long Beach,Yes
+62.0,Male,Non_Anginal,120.0,220.0,Normal_FBS,LV_Hypertrophy,86.0,No,0.0,,,,VA Long Beach,No
+71.0,Male,Non_Anginal,,221.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+74.0,Male,Typical_Angina,,216.0,High_FBS,Normal,,,,,,,VA Long Beach,Yes
+53.0,Male,Non_Anginal,155.0,175.0,High_FBS,ST_T_Abnormality,160.0,No,,,,6.0,VA Long Beach,No
+58.0,Male,Non_Anginal,150.0,219.0,Normal_FBS,ST_T_Abnormality,118.0,Yes,0.0,,,,VA Long Beach,Yes
+75.0,Male,Asymptomatic,160.0,310.0,High_FBS,Normal,112.0,Yes,2.0,Downsloping,,7.0,VA Long Beach,No
+56.0,Male,Non_Anginal,,208.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+58.0,Male,Non_Anginal,,232.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+64.0,Male,Asymptomatic,134.0,273.0,Normal_FBS,Normal,102.0,Yes,4.0,Downsloping,,,VA Long Beach,Yes
+54.0,Male,Non_Anginal,,203.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+54.0,Male,Atypical_Angina,,182.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+59.0,Male,Asymptomatic,140.0,274.0,Normal_FBS,Normal,154.0,Yes,2.0,Flat,,,VA Long Beach,No
+55.0,Male,Asymptomatic,,204.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+57.0,Male,Asymptomatic,144.0,270.0,High_FBS,ST_T_Abnormality,160.0,Yes,2.0,Flat,,,VA Long Beach,Yes
+61.0,Male,Asymptomatic,,292.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+41.0,Male,Asymptomatic,150.0,171.0,Normal_FBS,Normal,128.0,Yes,1.5,Flat,,,VA Long Beach,No
+71.0,Male,Asymptomatic,130.0,221.0,Normal_FBS,ST_T_Abnormality,115.0,Yes,0.0,,,,VA Long Beach,Yes
+38.0,Male,Asymptomatic,110.0,289.0,Normal_FBS,Normal,105.0,Yes,1.5,Downsloping,,,VA Long Beach,Yes
+55.0,Male,Asymptomatic,158.0,217.0,Normal_FBS,Normal,110.0,Yes,2.5,Flat,,,VA Long Beach,Yes
+56.0,Male,Asymptomatic,128.0,223.0,Normal_FBS,ST_T_Abnormality,119.0,Yes,2.0,Downsloping,,,VA Long Beach,Yes
+69.0,Male,Asymptomatic,,,High_FBS,Normal,,,,,,,VA Long Beach,Yes
+64.0,Male,Asymptomatic,150.0,193.0,Normal_FBS,ST_T_Abnormality,135.0,Yes,0.5,Flat,,,VA Long Beach,Yes
+72.0,Male,Asymptomatic,160.0,,High_FBS,LV_Hypertrophy,130.0,No,1.5,,,,VA Long Beach,Yes
+69.0,Male,Asymptomatic,,210.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+56.0,Male,Asymptomatic,,282.0,High_FBS,Normal,,,,,,,VA Long Beach,Yes
+62.0,Male,Asymptomatic,,170.0,Normal_FBS,ST_T_Abnormality,120.0,Yes,3.0,,,,VA Long Beach,Yes
+67.0,Male,Asymptomatic,,369.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+57.0,Male,Asymptomatic,156.0,173.0,Normal_FBS,LV_Hypertrophy,119.0,Yes,3.0,Downsloping,,,VA Long Beach,Yes
+69.0,Male,Asymptomatic,,289.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+51.0,Male,Asymptomatic,,,High_FBS,LV_Hypertrophy,,,,,,7.0,VA Long Beach,Yes
+48.0,Male,Asymptomatic,140.0,,Normal_FBS,Normal,159.0,Yes,1.5,Upsloping,,,VA Long Beach,Yes
+69.0,Male,Asymptomatic,122.0,216.0,High_FBS,LV_Hypertrophy,84.0,Yes,0.0,,,7.0,VA Long Beach,Yes
+69.0,Male,Non_Anginal,,271.0,Normal_FBS,LV_Hypertrophy,,,,,,,VA Long Beach,No
+64.0,Male,Asymptomatic,,244.0,High_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,Yes
+57.0,Male,Atypical_Angina,180.0,285.0,High_FBS,ST_T_Abnormality,120.0,No,0.8,,,,VA Long Beach,Yes
+53.0,Male,Asymptomatic,124.0,243.0,Normal_FBS,Normal,122.0,Yes,2.0,Flat,,7.0,VA Long Beach,Yes
+37.0,Male,Non_Anginal,118.0,240.0,Normal_FBS,LV_Hypertrophy,165.0,No,1.0,Flat,,3.0,VA Long Beach,No
+67.0,Male,Asymptomatic,140.0,219.0,Normal_FBS,ST_T_Abnormality,122.0,Yes,2.0,Flat,,7.0,VA Long Beach,Yes
+74.0,Male,Non_Anginal,140.0,237.0,High_FBS,Normal,94.0,No,0.0,,,,VA Long Beach,Yes
+63.0,Male,Atypical_Angina,,165.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+58.0,Male,Asymptomatic,100.0,213.0,Normal_FBS,ST_T_Abnormality,110.0,No,0.0,,,,VA Long Beach,No
+61.0,Male,Asymptomatic,190.0,287.0,High_FBS,LV_Hypertrophy,150.0,Yes,2.0,Downsloping,,,VA Long Beach,Yes
+64.0,Male,Asymptomatic,130.0,258.0,High_FBS,LV_Hypertrophy,130.0,No,0.0,,,6.0,VA Long Beach,Yes
+58.0,Male,Asymptomatic,160.0,256.0,High_FBS,LV_Hypertrophy,113.0,Yes,1.0,Upsloping,,,VA Long Beach,Yes
+60.0,Male,Asymptomatic,130.0,186.0,High_FBS,LV_Hypertrophy,140.0,Yes,0.5,Flat,,,VA Long Beach,Yes
+57.0,Male,Asymptomatic,122.0,264.0,Normal_FBS,LV_Hypertrophy,100.0,No,0.0,,,,VA Long Beach,Yes
+55.0,Male,Non_Anginal,,,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+55.0,Male,Asymptomatic,120.0,226.0,Normal_FBS,LV_Hypertrophy,127.0,Yes,1.7,Downsloping,,7.0,VA Long Beach,Yes
+56.0,Male,Asymptomatic,130.0,203.0,High_FBS,Normal,98.0,No,1.5,Flat,,7.0,VA Long Beach,Yes
+57.0,Male,Asymptomatic,130.0,207.0,Normal_FBS,ST_T_Abnormality,96.0,Yes,1.0,Flat,,,VA Long Beach,No
+61.0,Male,Non_Anginal,,284.0,Normal_FBS,Normal,,,,,,,VA Long Beach,Yes
+61.0,Male,Non_Anginal,120.0,337.0,Normal_FBS,Normal,98.0,Yes,0.0,,,,VA Long Beach,Yes
+58.0,Male,Non_Anginal,150.0,219.0,Normal_FBS,ST_T_Abnormality,118.0,Yes,0.0,,,,VA Long Beach,Yes
+74.0,Male,Asymptomatic,155.0,310.0,Normal_FBS,Normal,112.0,Yes,1.5,Downsloping,,,VA Long Beach,Yes
+68.0,Male,Non_Anginal,134.0,254.0,High_FBS,Normal,151.0,Yes,0.0,,,3.0,VA Long Beach,No
+51.0,Female,Asymptomatic,114.0,258.0,High_FBS,LV_Hypertrophy,96.0,No,1.0,Upsloping,,,VA Long Beach,No
+62.0,Male,Asymptomatic,160.0,254.0,High_FBS,ST_T_Abnormality,108.0,Yes,3.0,Flat,,,VA Long Beach,Yes
+53.0,Male,Asymptomatic,144.0,300.0,High_FBS,ST_T_Abnormality,128.0,Yes,1.5,Flat,,,VA Long Beach,Yes
+62.0,Male,Asymptomatic,158.0,170.0,Normal_FBS,ST_T_Abnormality,138.0,Yes,0.0,,,,VA Long Beach,Yes
+46.0,Male,Asymptomatic,134.0,310.0,Normal_FBS,Normal,126.0,No,0.0,,,3.0,VA Long Beach,Yes
+54.0,Female,Asymptomatic,127.0,333.0,High_FBS,ST_T_Abnormality,154.0,No,0.0,,,,VA Long Beach,Yes
+62.0,Male,Typical_Angina,,139.0,Normal_FBS,ST_T_Abnormality,,,,,,,VA Long Beach,No
+55.0,Male,Asymptomatic,122.0,223.0,High_FBS,ST_T_Abnormality,100.0,No,0.0,,,6.0,VA Long Beach,Yes
+58.0,Male,Asymptomatic,,385.0,High_FBS,LV_Hypertrophy,,,,,,,VA Long Beach,No
+62.0,Male,Atypical_Angina,120.0,254.0,Normal_FBS,LV_Hypertrophy,93.0,Yes,0.0,,,,VA Long Beach,Yes

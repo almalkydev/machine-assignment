@@ -1,0 +1,155 @@
+{
+  "dataset": {
+    "raw_rows": 920,
+    "unique_rows": 918,
+    "duplicates_removed": 2,
+    "raw_features": 13,
+    "retained_features": 11,
+    "encoded_features": 19,
+    "train_rows": 734,
+    "test_rows": 184,
+    "class_yes": 508,
+    "class_no": 410,
+    "zero_chol_fixed": 172,
+    "zero_bp_fixed": 1
+  },
+  "iqr_summary": {
+    "age": {
+      "q1": 47.0,
+      "q3": 60.0,
+      "iqr": 13.0,
+      "lower": 27.5,
+      "upper": 79.5,
+      "train_capped": 0,
+      "test_capped": 0,
+      "total_capped": 0
+    },
+    "trestbps": {
+      "q1": 120.0,
+      "q3": 140.0,
+      "iqr": 20.0,
+      "lower": 90.0,
+      "upper": 170.0,
+      "train_capped": 23,
+      "test_capped": 4,
+      "total_capped": 27
+    },
+    "chol": {
+      "q1": 217.0,
+      "q3": 267.75,
+      "iqr": 50.75,
+      "lower": 140.88,
+      "upper": 343.88,
+      "train_capped": 35,
+      "test_capped": 4,
+      "total_capped": 39
+    },
+    "thalach": {
+      "q1": 120.0,
+      "q3": 155.0,
+      "iqr": 35.0,
+      "lower": 67.5,
+      "upper": 207.5,
+      "train_capped": 2,
+      "test_capped": 1,
+      "total_capped": 3
+    },
+    "oldpeak": {
+      "q1": 0.0,
+      "q3": 1.5,
+      "iqr": 1.5,
+      "lower": -2.25,
+      "upper": 3.75,
+      "train_capped": 12,
+      "test_capped": 4,
+      "total_capped": 16
+    }
+  },
+  "train_medians": {
+    "age": 54.0,
+    "trestbps": 130.0,
+    "chol": 240.0,
+    "thalach": 140.0,
+    "oldpeak": 0.5
+  },
+  "train_modes": {
+    "sex": "Male",
+    "fbs": "Normal_FBS",
+    "exang": "No",
+    "cp": "Asymptomatic",
+    "restecg": "Normal"
+  },
+  "decision_tree": {
+    "max_depth": 4,
+    "n_leaves": 14,
+    "root_feature": "cp_Asymptomatic",
+    "root_threshold": 0.5,
+    "root_entropy": 0.9918,
+    "train_acc": 0.7888,
+    "cv_acc_mean": 0.7509,
+    "cv_acc_std": 0.0573,
+    "test_acc": 0.788,
+    "precision": 0.7944,
+    "recall": 0.8333,
+    "specificity": 0.7317,
+    "f1": 0.8134,
+    "roc_auc": 0.8508,
+    "mcc": 0.5693,
+    "cm": {
+      "tn": 60,
+      "fp": 22,
+      "fn": 17,
+      "tp": 85
+    },
+    "train_ms": 2.984,
+    "pred_ms": 0.797,
+    "root_info_gain": 0.1888
+  },
+  "decision_tree_unpruned": {
+    "depth": 21,
+    "leaves": 142,
+    "train_acc": 1.0,
+    "cv_acc": 0.7261,
+    "test_acc": 0.7663,
+    "roc_auc": 0.7617
+  },
+  "knn": {
+    "best_k": 19,
+    "train_acc": 0.8025,
+    "cv_acc_mean": 0.7891,
+    "cv_acc_std": 0.0501,
+    "test_acc": 0.8424,
+    "precision": 0.812,
+    "recall": 0.9314,
+    "specificity": 0.7317,
+    "f1": 0.8676,
+    "roc_auc": 0.9018,
+    "mcc": 0.6849,
+    "cm": {
+      "tn": 60,
+      "fp": 22,
+      "fn": 7,
+      "tp": 95
+    },
+    "train_ms": 0.375,
+    "pred_ms": 9.845,
+    "unscaled_test_acc": 0.6957,
+    "unscaled_precision": 0.7091,
+    "unscaled_recall": 0.7647,
+    "unscaled_specificity": 0.6098,
+    "unscaled_f1": 0.7358,
+    "unscaled_auc": 0.7244,
+    "scaling_gain_pp": 14.67
+  },
+  "feature_importances": {
+    "cp_Asymptomatic": 0.5186,
+    "age": 0.1069,
+    "exang": 0.1044,
+    "sex": 0.0854,
+    "oldpeak": 0.0758,
+    "thalach": 0.0356,
+    "slope_Flat": 0.0264,
+    "trestbps": 0.025,
+    "cp_Typical_Angina": 0.022
+  }
+}
