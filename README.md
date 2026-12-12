@@ -1,8 +1,8 @@
 # COMP 30043.1 - Machine Intelligence Systems (CW2 Assignment)
 
-**Student:** Ahmed Moammed Almalki (22F23034)  
+**Student:** Ahmed Moammed Almalki 
 **Session:** Session-A (Fall 2026)  
-**Faculty:** Dhanalakshmi Venugopal, Department of Computing, Middle East College  
+**Faculty:** Department of Computing, Middle East College  
 
 ## Project Overview
 
